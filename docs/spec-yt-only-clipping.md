@@ -77,6 +77,18 @@ player and so the editor show):
 - `scripts/yt-only/check-clip.mjs` checks any downloaded clip against the editor's `seg=` value this way (first and
   last frame of every segment, sound vs picture at every cut, side-by-side PNGs); the verifier uses the same check.
 
+**RapidAPI changed (2026-12-03).** Found while adding two Nate Soares videos (`RYn8d5hmKgw`, `CDZetGZiVGw`):
+- ~20% of requests are refused (`progress: 1000, success: 0`, "YouTube is blocking this download right now" /
+  "Unable to prepare streaming download link"). These sat out the 6 min stall timer, so Dec 2's four exports all
+  failed after ~18 min. Refusals now fail fast and are retried.
+- ~40% of `format=1080` requests come back 360p; RapidAPI's final `full_format` says so (`"mp4 [360p]"`).
+  `rapidApiBest` re-requests (3 at a time, ≤ 12 requests / 150 s) until it gets the wanted height; otherwise it
+  uses the best copy and marks the segment `lowRes`. `clip_exports.video_resolution` now records the output size.
+- Nearly every 1080p trim is now copy path ("VideoHandler"); frames still land exactly.
+- Trims start video at 2 frames and audio ~23 ms earlier (0.010–0.060 s). ffmpeg shifts all streams by that
+  earliest start, so the audio cut is now moved onto ffmpeg's clock (`fileStart`). Before: sound early by exactly
+  the audio start (+12…+60 ms, 6 videos); after: −0.3…+2.8 ms (4 videos, 24/25/29.97/59.94 fps), frames exact.
+
 **Deviations.**
 - Segment count: Apify returns 1,082 lines for this talk, not "2,9xx"; the verifier checks coverage (≥ 80% of the length, ≥ 1 line per 10 s) instead of > 2,000.
 - Storyboard: works when fetched from a residential IP; from Vercel the watch page doesn't yield the spec, so production falls back to the static thumbnails (verifier warns).

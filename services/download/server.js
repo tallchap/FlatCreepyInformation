@@ -131,6 +131,16 @@ const downloadUrlCache = new Map(); // videoId → { url, expiresAt }
 // side: the returned file holds only that stretch (it rounds the start down to
 // the second), so an export pulls a few MB instead of the whole video.
 async function rapidApiDownload(videoUrl, quality, job, range) {
+  return (await rapidApiRequest(videoUrl, quality, job, range)).url;
+}
+
+// One RapidAPI request → { url, fullFormat, height }. `height` is what RapidAPI
+// says it delivered ("mp4 [360p]"): since 2026-12 it often hands back 360p for
+// a format=1080 request, and refuses ~20% of requests outright ("YouTube is
+// blocking this download right now", progress 1000 + success 0). A refusal
+// throws at once with err.refused = true; it used to wait out the 6 min stall
+// timer. rapidApiBest() retries both cases.
+async function rapidApiRequest(videoUrl, quality, job, range) {
   const https = require("https");
   const format = quality === "1080p" ? "1080" : "720";
   const params = new URLSearchParams({
@@ -221,11 +231,19 @@ async function rapidApiDownload(videoUrl, quality, job, range) {
     }
 
     if (progress.success === 1 && progress.download_url) {
-      logDebug("rapidapi.ready", { download_url: progress.download_url, pollCount, elapsed: `${pollCount * 5}s` });
-      return progress.download_url;
+      const fullFormat = progress.full_format || "";
+      const m = /\[(\d{3,4})p\]/.exec(fullFormat);
+      logDebug("rapidapi.ready", { download_url: progress.download_url, fullFormat, pollCount, elapsed: `${pollCount * 5}s` });
+      return { url: progress.download_url, fullFormat, height: m ? Number(m[1]) : null };
     }
     if (progress.text === "Error" || progress.progress < 0) {
       throw new Error(`RapidAPI processing failed: ${progress.text}`);
+    }
+    // Finished without a file: RapidAPI refused this request. Retrying usually works.
+    if (progress.progress >= 1000 && !progress.success) {
+      const err = new Error(`RapidAPI refused: ${progress.text || progress.message || "no download_url"}`);
+      err.refused = true;
+      throw err;
     }
     // Stall detection: dynamic timeout — jobs that made more progress get more patience
     const dynamicTimeout = Math.min(BASE_STALL + progressChanges * STALL_EXTENSION, MAX_STALL);
@@ -234,6 +252,55 @@ async function rapidApiDownload(videoUrl, quality, job, range) {
       throw new Error(`RapidAPI stalled at ${lastProgressValue}% for ${(dynamicTimeout / 60_000).toFixed(0)}min (${progressChanges} changes). Last: ${JSON.stringify(lastProgress)}`);
     }
   }
+}
+
+// Ask RapidAPI until it delivers the requested height. Up to RAPID_PARALLEL
+// requests run at once (staggered); the first one at the wanted height wins.
+// If none does within RAPID_MAX_REQUESTS / RAPID_BUDGET_MS, the best copy seen
+// is used (r.lowRes = true) so the export still finishes. Measured 2026-12-03,
+// format=1080, 32 trims: 38% 1080p, 41% 360p, 22% refused; ~14 s each.
+const RAPID_PARALLEL = 3;
+const RAPID_MAX_REQUESTS = 12;
+const RAPID_BUDGET_MS = 150_000;
+function rapidApiBest(videoUrl, quality, range, job, label = "") {
+  const want = quality === "1080p" ? 1080 : 720;
+  const t0 = Date.now();
+  const stats = job ? (job.rapid = job.rapid || { requests: 0, refused: 0, lowRes: 0, errors: 0, log: [] }) : { requests: 0, refused: 0, lowRes: 0, errors: 0, log: [] };
+  let started = 0, finished = false, best = null, lastErr = null, running = 0;
+  return new Promise((resolve, reject) => {
+    const finish = () => {
+      if (finished || running > 0) return;
+      finished = true;
+      if (best) { best.lowRes = true; best.tries = started; logDebug("rapidapi.low-res", { label, want, got: best.fullFormat, tries: started }); resolve(best); }
+      else reject(lastErr || new Error("RapidAPI: no request succeeded"));
+    };
+    const worker = async (w) => {
+      running++;
+      if (w) await new Promise((r) => setTimeout(r, w * 1500));
+      while (!finished && started < RAPID_MAX_REQUESTS && Date.now() - t0 < RAPID_BUDGET_MS) {
+        started++; stats.requests++;
+        const rt = Date.now();
+        try {
+          const r = await rapidApiRequest(videoUrl, quality, range ? null : job, range);
+          stats.log.push({ label, format: r.fullFormat, sec: Math.round((Date.now() - rt) / 1000) });
+          if (r.height == null || r.height >= want) {
+            if (!finished) { finished = true; r.tries = started; resolve(r); }
+            break;
+          }
+          stats.lowRes++;
+          if (!best || r.height > best.height) best = r;
+        } catch (e) {
+          lastErr = e;
+          stats.log.push({ label, error: String(e.message).slice(0, 120), sec: Math.round((Date.now() - rt) / 1000) });
+          if (e.refused) stats.refused++;
+          else { stats.errors++; await new Promise((r) => setTimeout(r, 2000)); }
+        }
+      }
+      running--;
+      finish();
+    };
+    for (let w = 0; w < RAPID_PARALLEL; w++) worker(w);
+  });
 }
 
 // Probe a TCP port, returns true/false
@@ -925,8 +992,13 @@ setInterval(() => {
 //    (Cutting audio at `in` against a fitted base left the sound 10–53 ms late.)
 //  - Trim video timestamps can be irregular after frame 0, so video is cut by
 //    frame number, audio by its own timestamps.
+//  - ffmpeg shifts every stream by the file's earliest start time before the
+//    filters see it. Since 2026-12 trims start their audio ~23 ms before the
+//    video (video at 2 frames, audio at 0.010–0.060 s), so the audio cut point
+//    is moved onto that shifted clock (`fileStart`). Without it every export's
+//    sound ran early by exactly the audio start (+12…+60 ms, 6 videos).
 const COPY_PATH_SHIFT = 0.0127;
-function trimPlan(trimStartSec, seg, fps, path, videoStart) {
+function trimPlan(trimStartSec, seg, fps, path, videoStart, fileStart = 0) {
   const googleFirst = Math.ceil(trimStartSec * fps - 1e-6);
   const firstTrimFrame = path === "copy" ? Math.ceil((trimStartSec - COPY_PATH_SHIFT - 1 / fps) * fps - 1e-6) : googleFirst;
   const firstWanted = Math.floor(seg.in * fps + 1e-6); // the frame YouTube shows at `in`
@@ -934,23 +1006,24 @@ function trimPlan(trimStartSec, seg, fps, path, videoStart) {
   const cut = {
     startFrame: firstWanted - firstTrimFrame,
     frames: Math.max(1, endFrame - firstWanted),
-    videoStart, audioShift: path === "copy" ? -1 / fps : 0,
+    videoStart, fileStart, audioShift: path === "copy" ? -1 / fps : 0,
     firstTrimFrame, googleFirst,
   };
   setAudioStart(cut, fps);
   return cut;
 }
-// Audio starts at the trim time of the first kept frame (call again after
-// startFrame changes).
+// Audio starts at the trim time of the first kept frame, on ffmpeg's clock
+// (call again after startFrame changes).
 function setAudioStart(cut, fps) {
-  cut.audioStart = Math.max(0, cut.videoStart + cut.startFrame / fps + cut.audioShift);
+  cut.audioStart = Math.max(0, cut.videoStart + cut.startFrame / fps + cut.audioShift - (cut.fileStart || 0));
 }
 async function trimSource(file) {
   try {
-    const r = await execCapture("ffprobe", ["-v", "error", "-select_streams", "v:0", "-show_entries", "stream=start_time:stream_tags=handler_name", "-of", "json", file], { timeout: 20_000 });
-    const st = (JSON.parse(r.stdout).streams || [])[0] || {};
-    return { path: /Google/i.test(st.tags?.handler_name || "") ? "google" : "copy", handler: st.tags?.handler_name || "", videoStart: parseFloat(st.start_time) || 0 };
-  } catch { return { path: "google", handler: "", videoStart: 0 }; }
+    const r = await execCapture("ffprobe", ["-v", "error", "-select_streams", "v:0", "-show_entries", "stream=start_time:stream_tags=handler_name:format=start_time", "-of", "json", file], { timeout: 20_000 });
+    const j = JSON.parse(r.stdout);
+    const st = (j.streams || [])[0] || {};
+    return { path: /Google/i.test(st.tags?.handler_name || "") ? "google" : "copy", handler: st.tags?.handler_name || "", videoStart: parseFloat(st.start_time) || 0, fileStart: parseFloat(j.format?.start_time) || 0 };
+  } catch { return { path: "google", handler: "", videoStart: 0, fileStart: 0 }; }
 }
 
 // Cross-check: each segment also gets a 3 s "witness" trim from the same
@@ -1045,6 +1118,12 @@ async function processClipJob(jobId, { url, segments, quality, overlay, lengthSe
     job.streamDurations = await probeStreamDurations(clipFile);
     const { video: vd, audio: ad } = job.streamDurations;
     if (vd && ad && vd - ad > 0.1) logDebug("clip.audio-short", { jobId, video: vd, audio: ad });
+    // What the user actually gets (RapidAPI may have delivered less than asked).
+    try {
+      const r = await execCapture("ffprobe", ["-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", clipFile], { timeout: 20_000 });
+      const [w, h] = r.stdout.trim().split(",").map(Number);
+      if (w && h) job.outputResolution = `${w}x${h}`;
+    } catch {}
   };
   const planFor = (kind, q) => ({
     kind, quality: q, startedAt: Date.now(), encoderFreeAt: null, liveEncodeRate: null,
@@ -1079,10 +1158,12 @@ async function processClipJob(jobId, { url, segments, quality, overlay, lengthSe
         const fetchOriginal = async (file, range, tries, label) => {
           let src = null;
           for (let a = 1; a <= tries; a++) {
-            const dl = await rapidApiDownload(url, q, null, range);
-            await execCapture("curl", ["-fL", "-sS", "-o", file, dl], { timeout: 600_000 });
+            const r = await rapidApiBest(url, q, range, job, `${label} ${i + 1}`);
+            await execCapture("curl", ["-fL", "-sS", "-o", file, r.url], { timeout: 600_000 });
             src = await trimSource(file);
             src.tries = a;
+            src.fullFormat = r.fullFormat;
+            src.lowRes = !!r.lowRes;
             if (src.path === "google") return src;
             job.copyPathRetries = (job.copyPathRetries || 0) + 1;
             if (a < tries) job.bytesPulled += fs.statSync(file).size; // discarded copy-path download still counts
@@ -1107,17 +1188,18 @@ async function processClipJob(jobId, { url, segments, quality, overlay, lengthSe
         if (!plan.segs.some((x) => x.encoding)) job.stage = n > 1 ? `fetching ${arrived}/${n}` : "fetching";
         job.stageDetail = `${arrived}/${n} segment${n > 1 ? "s" : ""} fetched (${(job.bytesPulled / 1024 / 1024).toFixed(1)} MB)`;
         const fps = (await probeFps(raw)) || 60000 / 1001;
-        const cut = trimPlan(startSec, seg, fps, src.path, src.videoStart);
+        const cut = trimPlan(startSec, seg, fps, src.path, src.videoStart, src.fileStart);
         // Witness check: the two files' frames must line up as the rules say.
         const w0 = await witnessReady;
         const wf = w0?.file || null;
-        let check = { segment: i + 1, path: src.path, tries: src.tries, witness: !!wf, d: null, expected: null, correction: 0 };
+        let check = { segment: i + 1, path: src.path, tries: src.tries, format: src.fullFormat || null, witness: !!wf, d: null, expected: null, correction: 0 };
+        if (src.lowRes) { check.lowRes = true; job.lowResSegments = (job.lowResSegments || 0) + 1; }
         if (src.path !== "google") check.unverifiedCopyPath = true; // every retry came back from the copy path
         if (wf) {
           try {
             job.bytesPulled += fs.statSync(wf).size;
             const wsrc = w0.src;
-            const wplan = trimPlan(startSec, seg, fps, wsrc.path, wsrc.videoStart);
+            const wplan = trimPlan(startSec, seg, fps, wsrc.path, wsrc.videoStart, wsrc.fileStart);
             const w = await witnessOffset(raw, wf);
             const expected = wplan.firstTrimFrame - cut.firstTrimFrame; // main frame `expected` == witness frame 0
             const sure = w.err < 1 || (w.margin != null && w.margin >= 1.05);
@@ -1190,7 +1272,7 @@ async function processClipJob(jobId, { url, segments, quality, overlay, lengthSe
           job.stageDetail = "RapidAPI: requesting...";
           logDebug("rapidapi.starting", { url, quality: `${heightLimit}p` });
           logClipEvent({ jobId, videoId, pipeline: "clip", step: "rapidapi-init", status: "info", detail: { quality: `${heightLimit}p` } });
-          downloadUrl = await rapidApiDownload(url, quality, job);
+          downloadUrl = (await rapidApiBest(url, quality, null, job, "whole")).url;
           if (videoId) {
             downloadUrlCache.set(`${videoId}-${heightLimit}`, { url: downloadUrl, expiresAt: Date.now() + 3600_000 });
           }
@@ -1341,7 +1423,7 @@ async function processClipJob(jobId, { url, segments, quality, overlay, lengthSe
       trim_sec: timings.trimDone ? (timings.trimDone - (timings.downloadDone || timings.start)) / 1000 : null,
       file_size_bytes: size,
       video_duration_sec: videoMeta?.duration_sec || null,
-      video_resolution: videoMeta?.width ? `${videoMeta.width}x${videoMeta.height}` : null,
+      video_resolution: job.outputResolution || (videoMeta?.width ? `${videoMeta.width}x${videoMeta.height}` : null),
       created_at: new Date(timings.start).toISOString(),
     });
   } catch (error) {
@@ -1369,7 +1451,7 @@ async function processClipJob(jobId, { url, segments, quality, overlay, lengthSe
       trim_sec: null,
       file_size_bytes: null,
       video_duration_sec: videoMeta?.duration_sec || null,
-      video_resolution: videoMeta?.width ? `${videoMeta.width}x${videoMeta.height}` : null,
+      video_resolution: job.outputResolution || (videoMeta?.width ? `${videoMeta.width}x${videoMeta.height}` : null),
       created_at: new Date(timings.start).toISOString(),
     });
   }
@@ -1916,7 +1998,7 @@ app.get("/clip/:jobId", (req, res) => {
     bytesPulled: job.bytesPulled || null, sourceDuration: job.sourceDuration || null,
     outputDuration: job.outputDuration || null, streamDurations: job.streamDurations || null, fps: job.fps || null, timings: job.timings || null,
     stageLog: job.stageLog || null, elapsedSec: Number(((Date.now() - job.createdAt) / 1000).toFixed(1)),
-    etaSec: etaRemainingSec(job), qualityUsed: job.qualityUsed || null, trimChecks: job.trimChecks || null, copyPathRetries: job.copyPathRetries || 0,
+    etaSec: etaRemainingSec(job), qualityUsed: job.qualityUsed || null, outputResolution: job.outputResolution || null, lowResSegments: job.lowResSegments || 0, rapid: job.rapid || null, trimChecks: job.trimChecks || null, copyPathRetries: job.copyPathRetries || 0,
   });
 });
 
