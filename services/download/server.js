@@ -1151,33 +1151,41 @@ async function processClipJob(jobId, { url, segments, quality, overlay, lengthSe
         const ps = plan.segs[i];
         ps.fetchLen = endSec - startSec;
         const t0 = Date.now();
-        // Fetch a trim until it comes from the original path. Copy-path trims
-        // (an intermediate copy on RapidAPI's side, ~8% of requests) are
-        // usually 1–2 frames early but on some videos start seconds off, with
-        // audio and video off from each other — so they are re-requested.
-        const fetchOriginal = async (file, range, tries, label) => {
-          let src = null;
-          for (let a = 1; a <= tries; a++) {
+        // Fetch one trim. Since 2026-12 nearly every 1080p trim comes from the
+        // copy path ("VideoHandler"); re-requesting for the original path no
+        // longer finds it (0 of ~30 retries), so copy-path trims are used and
+        // the witness trim confirms their frames. A failed download (RapidAPI's
+        // file hosts sometimes answer 504) gets a fresh URL instead of failing
+        // the whole attempt.
+        const fetchTrim = async (file, range, label) => {
+          let lastErr = null;
+          for (let a = 1; a <= 3; a++) {
             const r = await rapidApiBest(url, q, range, job, `${label} ${i + 1}`);
-            await execCapture("curl", ["-fL", "-sS", "-o", file, r.url], { timeout: 600_000 });
-            src = await trimSource(file);
+            try {
+              await execCapture("curl", ["-fL", "-sS", "-o", file, r.url], { timeout: 600_000 });
+            } catch (e) {
+              lastErr = e;
+              job.downloadRetries = (job.downloadRetries || 0) + 1;
+              logDebug("rapidapi.download-failed", { jobId, segment: i + 1, label, attempt: a, error: String(e.stderr || e.message).slice(0, 200) });
+              await unlink(file).catch(() => {});
+              continue;
+            }
+            const src = await trimSource(file);
             src.tries = a;
             src.fullFormat = r.fullFormat;
             src.lowRes = !!r.lowRes;
-            if (src.path === "google") return src;
-            job.copyPathRetries = (job.copyPathRetries || 0) + 1;
-            if (a < tries) job.bytesPulled += fs.statSync(file).size; // discarded copy-path download still counts
-            logDebug("rapidapi.copy-path", { jobId, segment: i + 1, label, attempt: a, handler: src.handler, retrying: a < tries });
+            if (src.path !== "google") logDebug("rapidapi.copy-path", { jobId, segment: i + 1, label, handler: src.handler });
+            return src;
           }
-          return src;
+          throw lastErr;
         };
         const witness = join(tmpdir(), `raw-${jobId}-${i + 1}-w.mp4`);
         const witnessReady = limit(async () => {
-          const wsrc = await fetchOriginal(witness, { startSec, endSec: startSec + 3 }, 2, "witness");
+          const wsrc = await fetchTrim(witness, { startSec, endSec: startSec + 3 }, "witness");
           return { file: witness, src: wsrc };
         }).catch((e) => { logDebug("rapidapi.witness-failed", { jobId, segment: i + 1, error: e.message }); return null; });
         const raw = join(tmpdir(), `raw-${jobId}-${i + 1}.mp4`);
-        const src = await fetchOriginal(raw, { startSec, endSec }, 3, "main");
+        const src = await fetchTrim(raw, { startSec, endSec }, "main");
         ps.urlAt = Date.now();
         learn(etaRates, "rapidPrepSec", (ps.urlAt - t0) / 1000);
         ps.arrivedAt = Date.now();
@@ -1194,7 +1202,6 @@ async function processClipJob(jobId, { url, segments, quality, overlay, lengthSe
         const wf = w0?.file || null;
         let check = { segment: i + 1, path: src.path, tries: src.tries, format: src.fullFormat || null, witness: !!wf, d: null, expected: null, correction: 0 };
         if (src.lowRes) { check.lowRes = true; job.lowResSegments = (job.lowResSegments || 0) + 1; }
-        if (src.path !== "google") check.unverifiedCopyPath = true; // every retry came back from the copy path
         if (wf) {
           try {
             job.bytesPulled += fs.statSync(wf).size;
@@ -1211,9 +1218,12 @@ async function processClipJob(jobId, { url, segments, quality, overlay, lengthSe
               logDebug("rapidapi.witness-mismatch", { jobId, ...check });
             }
             if (check.correction) { cut.startFrame += check.correction; setAudioStart(cut, fps); }
+            check.witnessAgrees = sure && w.d === expected;
           } catch (e) { check.error = e.message; }
           await unlink(wf).catch(() => {});
         }
+        // A copy-path trim is trusted only when its witness lines up with it.
+        if (src.path !== "google" && !check.witnessAgrees) check.unverifiedCopyPath = true;
         job.trimChecks[i] = check;
         logDebug("rapidapi.witness", { jobId, ...check });
         const got = await probeDuration(raw);
@@ -1998,7 +2008,7 @@ app.get("/clip/:jobId", (req, res) => {
     bytesPulled: job.bytesPulled || null, sourceDuration: job.sourceDuration || null,
     outputDuration: job.outputDuration || null, streamDurations: job.streamDurations || null, fps: job.fps || null, timings: job.timings || null,
     stageLog: job.stageLog || null, elapsedSec: Number(((Date.now() - job.createdAt) / 1000).toFixed(1)),
-    etaSec: etaRemainingSec(job), qualityUsed: job.qualityUsed || null, outputResolution: job.outputResolution || null, lowResSegments: job.lowResSegments || 0, rapid: job.rapid || null, trimChecks: job.trimChecks || null, copyPathRetries: job.copyPathRetries || 0,
+    etaSec: etaRemainingSec(job), qualityUsed: job.qualityUsed || null, outputResolution: job.outputResolution || null, lowResSegments: job.lowResSegments || 0, rapid: job.rapid || null, trimChecks: job.trimChecks || null, copyPathRetries: job.copyPathRetries || 0, downloadRetries: job.downloadRetries || 0,
   });
 });
 
