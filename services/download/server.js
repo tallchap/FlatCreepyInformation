@@ -992,8 +992,13 @@ setInterval(() => {
 //    (Cutting audio at `in` against a fitted base left the sound 10–53 ms late.)
 //  - Trim video timestamps can be irregular after frame 0, so video is cut by
 //    frame number, audio by its own timestamps.
+//  - ffmpeg shifts every stream by the file's earliest start time before the
+//    filters see it. Since 2026-12 trims start their audio ~23 ms before the
+//    video (video at 2 frames, audio at 0.010–0.060 s), so the audio cut point
+//    is moved onto that shifted clock (`fileStart`). Without it every export's
+//    sound ran early by exactly the audio start (+12…+60 ms, 6 videos).
 const COPY_PATH_SHIFT = 0.0127;
-function trimPlan(trimStartSec, seg, fps, path, videoStart) {
+function trimPlan(trimStartSec, seg, fps, path, videoStart, fileStart = 0) {
   const googleFirst = Math.ceil(trimStartSec * fps - 1e-6);
   const firstTrimFrame = path === "copy" ? Math.ceil((trimStartSec - COPY_PATH_SHIFT - 1 / fps) * fps - 1e-6) : googleFirst;
   const firstWanted = Math.floor(seg.in * fps + 1e-6); // the frame YouTube shows at `in`
@@ -1001,23 +1006,24 @@ function trimPlan(trimStartSec, seg, fps, path, videoStart) {
   const cut = {
     startFrame: firstWanted - firstTrimFrame,
     frames: Math.max(1, endFrame - firstWanted),
-    videoStart, audioShift: path === "copy" ? -1 / fps : 0,
+    videoStart, fileStart, audioShift: path === "copy" ? -1 / fps : 0,
     firstTrimFrame, googleFirst,
   };
   setAudioStart(cut, fps);
   return cut;
 }
-// Audio starts at the trim time of the first kept frame (call again after
-// startFrame changes).
+// Audio starts at the trim time of the first kept frame, on ffmpeg's clock
+// (call again after startFrame changes).
 function setAudioStart(cut, fps) {
-  cut.audioStart = Math.max(0, cut.videoStart + cut.startFrame / fps + cut.audioShift);
+  cut.audioStart = Math.max(0, cut.videoStart + cut.startFrame / fps + cut.audioShift - (cut.fileStart || 0));
 }
 async function trimSource(file) {
   try {
-    const r = await execCapture("ffprobe", ["-v", "error", "-select_streams", "v:0", "-show_entries", "stream=start_time:stream_tags=handler_name", "-of", "json", file], { timeout: 20_000 });
-    const st = (JSON.parse(r.stdout).streams || [])[0] || {};
-    return { path: /Google/i.test(st.tags?.handler_name || "") ? "google" : "copy", handler: st.tags?.handler_name || "", videoStart: parseFloat(st.start_time) || 0 };
-  } catch { return { path: "google", handler: "", videoStart: 0 }; }
+    const r = await execCapture("ffprobe", ["-v", "error", "-select_streams", "v:0", "-show_entries", "stream=start_time:stream_tags=handler_name:format=start_time", "-of", "json", file], { timeout: 20_000 });
+    const j = JSON.parse(r.stdout);
+    const st = (j.streams || [])[0] || {};
+    return { path: /Google/i.test(st.tags?.handler_name || "") ? "google" : "copy", handler: st.tags?.handler_name || "", videoStart: parseFloat(st.start_time) || 0, fileStart: parseFloat(j.format?.start_time) || 0 };
+  } catch { return { path: "google", handler: "", videoStart: 0, fileStart: 0 }; }
 }
 
 // Cross-check: each segment also gets a 3 s "witness" trim from the same
@@ -1182,7 +1188,7 @@ async function processClipJob(jobId, { url, segments, quality, overlay, lengthSe
         if (!plan.segs.some((x) => x.encoding)) job.stage = n > 1 ? `fetching ${arrived}/${n}` : "fetching";
         job.stageDetail = `${arrived}/${n} segment${n > 1 ? "s" : ""} fetched (${(job.bytesPulled / 1024 / 1024).toFixed(1)} MB)`;
         const fps = (await probeFps(raw)) || 60000 / 1001;
-        const cut = trimPlan(startSec, seg, fps, src.path, src.videoStart);
+        const cut = trimPlan(startSec, seg, fps, src.path, src.videoStart, src.fileStart);
         // Witness check: the two files' frames must line up as the rules say.
         const w0 = await witnessReady;
         const wf = w0?.file || null;
@@ -1193,7 +1199,7 @@ async function processClipJob(jobId, { url, segments, quality, overlay, lengthSe
           try {
             job.bytesPulled += fs.statSync(wf).size;
             const wsrc = w0.src;
-            const wplan = trimPlan(startSec, seg, fps, wsrc.path, wsrc.videoStart);
+            const wplan = trimPlan(startSec, seg, fps, wsrc.path, wsrc.videoStart, wsrc.fileStart);
             const w = await witnessOffset(raw, wf);
             const expected = wplan.firstTrimFrame - cut.firstTrimFrame; // main frame `expected` == witness frame 0
             const sure = w.err < 1 || (w.margin != null && w.margin >= 1.05);
