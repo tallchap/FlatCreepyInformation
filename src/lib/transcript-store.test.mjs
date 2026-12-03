@@ -5,7 +5,7 @@ import ts from 'typescript';
 const source=readFileSync(new URL('./transcript-store.ts',import.meta.url),'utf8')
   .replace(/import \{ BQ_PROJECT, BQ_DATASET \} from "@\/lib\/bigquery-schema";/,'const BQ_PROJECT="youtubetranscripts-429803";const BQ_DATASET="reptranscripts";');
 const compiled=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText;
-const {buildSegmentRows,replaceTranscriptSql,replaceTranscript,REPLACE_TRANSCRIPT_TYPES,DEFAULT_TRANSCRIPT_TABLES}=await import('data:text/javascript;base64,'+Buffer.from(compiled).toString('base64'));
+const {buildSegmentRows,replaceTranscriptSql,replaceTranscript,REPLACE_TRANSCRIPT_TYPES,DEFAULT_TRANSCRIPT_TABLES,REPLACE_RETRY,isTransactionConflict}=await import('data:text/javascript;base64,'+Buffer.from(compiled).toString('base64'));
 
 test('segment rows keep the app shape: padded ids, next-start end times, last end null',()=>{
   const rows=buildSegmentRows('abcdefghijk',[{start:0.5,text:'one'},{Start:'2',Text:'two'},{start:4,text:3}]);
@@ -51,4 +51,33 @@ test('video_source: new rows default to bunny, re-ingests keep the stored value 
   await replaceTranscript(fake,video,[]);
   assert.equal(calls[0].params.video_source,'youtube');
   assert.equal(calls[0].types.video_source,'STRING');
+});
+
+const VID=(id)=>({video_id:id,video_title:null,channel_name:null,published_date:null,youtube_link:null,video_length:null,speaker_source:'A',created_time:'2026-12-03T00:00:00.000Z'});
+const noSleep=async()=>{};
+test('writes from one process never overlap (BigQuery aborts concurrent transactions on a table)',async()=>{
+  let active=0,peak=0;const order=[];
+  const fake={query:async o=>{active++;peak=Math.max(peak,active);await new Promise(r=>setTimeout(r,15));order.push(o.params.video_id);active--;return [[]]}};
+  await Promise.all(['a','b','c','d'].map(id=>replaceTranscript(fake,VID(id),[],undefined,noSleep)));
+  assert.equal(peak,1);assert.deepEqual(order,['a','b','c','d']);
+});
+test('a transaction conflict is retried, then succeeds',async()=>{
+  let n=0;const waits=[];
+  const fake={query:async()=>{n++;if(n<3)throw new Error('Query error: Transaction is aborted due to concurrent update against table p:d.youtube_videos.');return [[]]}};
+  await replaceTranscript(fake,VID('x'),[],undefined,async ms=>{waits.push(ms)});
+  assert.equal(n,3);assert.equal(waits.length,2);assert.ok(waits[1]>=waits[0]*0.5);
+});
+test('conflict retries are bounded; other errors are not retried',async()=>{
+  let n=0;const conflict={query:async()=>{n++;throw new Error('Transaction is aborted due to concurrent update')}};
+  await assert.rejects(replaceTranscript(conflict,VID('y'),[],undefined,noSleep),/concurrent update/);
+  assert.equal(n,REPLACE_RETRY.attempts);
+  let m=0;const assertFail={query:async()=>{m++;throw new Error('expected exactly one youtube_videos row')}};
+  await assert.rejects(replaceTranscript(assertFail,VID('z'),[],undefined,noSleep),/exactly one/);
+  assert.equal(m,1);
+});
+test('a failed write does not block the next one',async()=>{
+  const bad={query:async()=>{throw new Error('boom')}};const ok={query:async()=>[[]]};
+  await assert.rejects(replaceTranscript(bad,VID('p'),[],undefined,noSleep),/boom/);
+  await replaceTranscript(ok,VID('q'),[],undefined,noSleep);
+  assert.ok(isTransactionConflict(new Error('could not serialize access')));assert.ok(!isTransactionConflict(new Error('boom')));
 });

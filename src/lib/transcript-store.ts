@@ -127,15 +127,46 @@ export const REPLACE_TRANSCRIPT_TYPES = {
   ],
 } as const;
 
+// BigQuery aborts a transaction when another one is updating the same table
+// ("Transaction is aborted due to concurrent update against table …"). Every
+// write here MERGEs youtube_videos and DELETEs from the segments table, so two
+// at once collide: a 4-wide bulk ingest lost 3 of 4 videos (2026-12-03).
+// Writes from this process therefore run one at a time, and a write aborted by
+// another process is retried — safe, because each write replaces the video's
+// row and segments wholesale.
+const CONFLICT = /concurrent update|Transaction is aborted|could not serialize access/i;
+export const REPLACE_RETRY = { attempts: 6, baseMs: 2000, maxMs: 30_000 };
+let writeChain: Promise<unknown> = Promise.resolve();
+
+export function isTransactionConflict(err: unknown): boolean {
+  return CONFLICT.test(String((err as any)?.message ?? err));
+}
+
 export async function replaceTranscript(
   bigQuery: { query: (opts: any) => Promise<any> },
   video: VideoRow,
   segments: SegmentRow[],
   tables: TranscriptTables = DEFAULT_TRANSCRIPT_TABLES,
+  sleep: (ms: number) => Promise<void> = (ms) => new Promise((r) => setTimeout(r, ms)),
 ): Promise<void> {
-  await bigQuery.query({
-    query: replaceTranscriptSql(tables),
-    params: { ...video, video_source: video.video_source ?? null, segments },
-    types: REPLACE_TRANSCRIPT_TYPES,
-  });
+  const write = async () => {
+    for (let attempt = 1; ; attempt++) {
+      try {
+        await bigQuery.query({
+          query: replaceTranscriptSql(tables),
+          params: { ...video, video_source: video.video_source ?? null, segments },
+          types: REPLACE_TRANSCRIPT_TYPES,
+        });
+        return;
+      } catch (err) {
+        if (!isTransactionConflict(err) || attempt >= REPLACE_RETRY.attempts) throw err;
+        const wait = Math.min(REPLACE_RETRY.maxMs, REPLACE_RETRY.baseMs * 2 ** (attempt - 1)) * (0.5 + Math.random());
+        console.warn(`[transcript-store] ${video.video_id}: transaction conflict, retry ${attempt}/${REPLACE_RETRY.attempts - 1} in ${(wait / 1000).toFixed(1)}s`);
+        await sleep(wait);
+      }
+    }
+  };
+  const run = writeChain.then(write, write);
+  writeChain = run.catch(() => {});
+  return run;
 }
