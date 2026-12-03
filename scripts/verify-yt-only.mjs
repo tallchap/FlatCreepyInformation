@@ -185,7 +185,7 @@ async function main() {
     const tc = status.trimChecks || [];
     check("witness check ran on every segment", tc.length === SEGMENTS.length && tc.every((c) => c && c.witness && c.d != null) ? "pass" : "warn",
       tc.map((c) => c ? `#${c.segment} ${c.path}${c.tries > 1 ? ` after ${c.tries} tries` : ""} d=${c.d}${c.correction ? ` → corrected +${c.correction}f` : ""} (err ${c.err})` : "?").join(" · ") + ` · copy-path retries ${status.copyPathRetries || 0}`);
-    if (tc.some((c) => c?.unverifiedCopyPath)) check("no segment left on an unverified copy-path trim", "fail", "every retry came back from the copy path");
+    if (tc.some((c) => c?.unverifiedCopyPath)) check("no copy-path segment without a matching witness", "fail", tc.filter((c) => c?.unverifiedCopyPath).map((c) => `#${c.segment} d=${c.d} expected=${c.expected}${c.error ? ` ${c.error}` : ""}`).join(" · "));
   }
   report.etaTrace = etaTrace;
   report.panelEta = panelEtaSeen;
