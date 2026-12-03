@@ -30,7 +30,8 @@ and every export fetches the video from YouTube at that moment (RapidAPI, then y
 the Render download service, sends it, and deletes it. Nothing is written to Bunny or GCS.
 
 - One video: `/admin/add-video` — paste a URL, check the speaker, **Add**. Under a minute.
-- In bulk: `npx tsx scripts/ingest-batch.ts --ids ids.txt --speaker "…" --yt-only` (skips the videos phase).
+- In bulk: `npx tsx scripts/ingest-batch.ts --ids ids.txt --speaker "…" --yt-only --confirmed-speaker --concurrency 4`
+  (skips the videos phase). Tested 2026-12-03: two batches of 4 Nate Soares videos, 104–123 s per batch, all green.
 - The verify phase shows `yt-only` in the Bunny column and counts it as complete.
 - Private, age-restricted, non-embeddable and live videos are refused.
 - If the video later disappears from YouTube it can no longer be clipped (Bunny copies could be).
