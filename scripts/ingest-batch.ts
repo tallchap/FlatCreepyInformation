@@ -324,14 +324,20 @@ async function transcriptsPhase(ids: string[], note: (b: string, id: string) => 
         }
       }
 
-      transcript.google_doc_url = await createTranscriptDoc(transcript, {
-        videoId: metadata.videoId,
-        title: metadata.title,
-        speaker: metadata.speaker,
-        channelName: metadata.channelName || undefined,
-        publishedAt: metadata.publishedAt || undefined,
-        language: transcript.language,
-      });
+      // The Google Doc copy is optional (as in /admin/add-video): a Docs API
+      // timeout used to fail the whole video (2026-12-03, Newsmax 1jBLtTUNDtI).
+      try {
+        transcript.google_doc_url = await createTranscriptDoc(transcript, {
+          videoId: metadata.videoId,
+          title: metadata.title,
+          speaker: metadata.speaker,
+          channelName: metadata.channelName || undefined,
+          publishedAt: metadata.publishedAt || undefined,
+          language: transcript.language,
+        });
+      } catch (e: any) {
+        console.log(`  [${videoId}] Google Doc skipped: ${e?.message || e}`);
+      }
 
       await addToBigQuery(transcript, metadata);
 
