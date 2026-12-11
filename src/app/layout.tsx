@@ -20,9 +20,9 @@ const display = Source_Serif_4({
 });
 
 export const metadata: Metadata = {
-  title: "snippysaurus",
+  title: "Snippy",
   description:
-    "Snippysaurus helps you find clip-worthy quotes from 3 000+ AI-focused video transcripts.",
+    "Snippy helps you find clip-worthy quotes from 3 000+ AI-focused video transcripts.",
 };
 
 export default function RootLayout({

@@ -4,7 +4,7 @@ import { NavLinks } from "./nav-links";
 export function Navbar() {
   return (
     <header className="site-header">
-      <Link href="/" className="site-brand" aria-label="Snippysaurus home">
+      <Link href="/" className="site-brand" aria-label="Snippy home">
         <Image
           src="/snippysaurus-logo.png"
           alt=""
@@ -12,9 +12,7 @@ export function Navbar() {
           height={53}
           priority
         />
-        <span>
-          snippysaurus<span className="brand-dot">.</span>
-        </span>
+        <span>Snippy</span>
       </Link>
       <NavLinks />
     </header>

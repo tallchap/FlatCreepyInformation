@@ -44,6 +44,24 @@ const nextConfig: NextConfig = {
       bodySizeLimit: "10mb",
     },
   },
+  // The site moved from www.snippysaurus.com to snippy.tv on 2026-12-10. Pages on the old name
+  // redirect to the same path on the new one. What stays served on the old name, on purpose:
+  //   /api and /_next    callers send tokens, and clients drop them on a cross-host redirect
+  //   /daily/* machinery admin, email, unsubscribe (mail providers POST to it), events, and the
+  //                      images that already-sent newsletters load
+  // So under /daily only the pages people open are redirected: the list, a day, a clip, the archive.
+  async redirects() {
+    const has = [{ type: "host" as const, value: "www.snippysaurus.com" }];
+    const to = "https://snippy.tv";
+    return [
+      { source: "/", has, destination: `${to}/`, statusCode: 301 },
+      { source: "/daily", has, destination: `${to}/daily`, statusCode: 301 },
+      { source: "/daily/:date(\\d{4}-\\d{2}-\\d{2})", has, destination: `${to}/daily/:date`, statusCode: 301 },
+      { source: "/daily/clip/:path*", has, destination: `${to}/daily/clip/:path*`, statusCode: 301 },
+      { source: "/daily/archive/:path*", has, destination: `${to}/daily/archive/:path*`, statusCode: 301 },
+      { source: "/:path((?!api/|api$|_next/|daily/|daily$).*)", has, destination: `${to}/:path`, statusCode: 301 },
+    ];
+  },
   // Snippy Daily (the public daily-clips listicle) is a static Cloudflare Worker in
   // tallchap/snippy-daily-clips (site/public). Serve it under /daily on this domain.
   async rewrites() {
