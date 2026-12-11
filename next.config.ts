@@ -58,6 +58,7 @@ const nextConfig: NextConfig = {
       { source: "/daily", has, destination: `${to}/daily`, statusCode: 301 },
       { source: "/daily/:date(\\d{4}-\\d{2}-\\d{2})", has, destination: `${to}/daily/:date`, statusCode: 301 },
       { source: "/daily/clip/:path*", has, destination: `${to}/daily/clip/:path*`, statusCode: 301 },
+      { source: "/daily/archive", has, destination: `${to}/daily/archive`, statusCode: 301 },
       { source: "/daily/archive/:path*", has, destination: `${to}/daily/archive/:path*`, statusCode: 301 },
       { source: "/:path((?!api/|api$|_next/|daily/|daily$).*)", has, destination: `${to}/:path`, statusCode: 301 },
     ];
