@@ -163,8 +163,6 @@
 @media (max-width: 540px) {
   :global(body):has(.surface) > :global(nav) { padding: 12px; }
   :global(body):has(.surface) > :global(nav) > div { gap: 8px; }
-  :global(body):has(.surface) > :global(nav) img[alt="Snippysaurus Logo"] { width: 48px; height: auto; }
-  :global(body):has(.surface) > :global(nav) img[alt="Snippysaurus"] { width: 220px; height: auto; }
   :global(body):has(.surface) > :global(nav) > div > div:first-child { justify-content: center; }
   :global(body):has(.surface) > :global(nav) > div > div:last-child { gap: 2px; }
   :global(body):has(.surface) > :global(nav) > div > div:last-child a { font-size: 14px; padding: 8px; min-height: 44px; }
