@@ -7,7 +7,7 @@ export default function AboutPage() {
       {/* ─────────── Intro card ─────────── */}
       <div className="bg-white rounded-lg shadow-md p-6">
         <p className="text-lg mb-6">
-          Snippysaurus helps you find clip-worthy quotes from 3 000+ AI-focused
+          Snippy helps you find clip-worthy quotes from 3 000+ AI-focused
           video transcripts.
         </p>
 

@@ -32,11 +32,11 @@ export function ClipPlayer({
         className="w-full h-full object-contain"
         onPlay={() => setHasStarted(true)}
       />
-      {/* Snippysaurus logo overlay — disappears on play */}
+      {/* Snippy logo overlay — disappears on play */}
       {!hasStarted && <div className="absolute inset-0 bg-black/60 flex items-center justify-center pointer-events-none">
         <Image
           src="/snippysaurus-logo.png"
-          alt="Snippysaurus"
+          alt="Snippy"
           width={64}
           height={64}
           className="rounded-[10px]"
