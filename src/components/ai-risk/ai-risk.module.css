@@ -1,0 +1,30 @@
+.groupFilter { flex-wrap: wrap; border-radius: 18px; }
+.groupCount { margin-left: 6px; opacity: .65; font-weight: 500; }
+.search { flex: 1; min-width: 200px; max-width: 280px; }
+.group { margin-top: 36px; }
+.groupHeading { font-size: 11px; color: #b22a2a; text-transform: uppercase; letter-spacing: .1em; font-weight: 700; padding-bottom: 8px; border-bottom: 2px solid var(--forest); margin-bottom: 4px; }
+.person { padding: 22px 0 6px; scroll-margin-top: 16px; }
+.personHeader { display: flex; align-items: center; gap: 14px; margin-bottom: 12px; }
+.personHeader h3 { margin: 0; font-family: var(--browse-display), Georgia, serif; font-size: 24px; font-weight: 600; line-height: 1.15; }
+.personHeader p { margin: 2px 0 0; color: var(--muted); font-size: 13px; }
+.clips { display: flex; flex-direction: column; gap: 8px; }
+.clips > div.clip { display: block; }
+.clip { background: white; border: 1px solid var(--rule); border-left: 3px solid #e3b062; border-radius: 8px; padding: 12px 14px; }
+.clip[data-stance=alarmed] { border-left-color: #c92e2e; }
+.clipLink { display: flex; gap: 10px; align-items: flex-start; text-decoration: none; color: var(--forest); }
+.clipLink:hover .quote { text-decoration: underline; text-decoration-color: #c92e2e; text-underline-offset: 3px; }
+.clipLink .quote { font-family: var(--browse-display), Georgia, serif; font-size: 17px; line-height: 1.5; }
+.prompt { color: var(--muted); font-style: italic; }
+.clipMeta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin: 8px 0 0 34px; font-size: 12px; color: var(--muted); }
+.clipMeta a { color: #b22a2a; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 3px; }
+.clipMeta a:hover { text-decoration: underline; }
+.range { font-family: var(--font-geist-mono), monospace; color: var(--forest); }
+.transcript { flex-basis: 100%; }
+.transcript summary { cursor: pointer; font-weight: 600; color: var(--forest); width: max-content; }
+.transcript p { margin: 6px 0 0; padding: 10px 12px; background: var(--cream); border: 1px solid var(--rule); border-radius: 6px; font-family: var(--font-geist-mono), monospace; font-size: 12px; line-height: 1.6; color: #3f3d37; white-space: pre-wrap; }
+.method { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--rule); font-size: 13px; line-height: 1.6; color: var(--muted); max-width: 860px; }
+.method strong { color: var(--forest); }
+@media (max-width: 800px) {
+  .clipMeta { margin-left: 0; }
+  .personHeader h3 { font-size: 20px; }
+}
