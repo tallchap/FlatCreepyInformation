@@ -2540,80 +2540,6 @@
    ]
   },
   {
-   "name": "Nethys",
-   "role": "Pseudonymous AI-risk commentator",
-   "group": "Media, hosts & commentators",
-   "videos": [
-    {
-     "id": "Hes10uWGP7Y",
-     "title": "This Yudkowskian Has A 99.999% P(Doom)",
-     "channel": "Doom Debates",
-     "published": "2024-11-27",
-     "quotes": [
-      {
-       "id": "aq0326",
-       "text": "I have a 99.999 maybe percent p(doom) over the next 40 years. We've practically already lost this game unless something genuinely super unlikely happens.",
-       "prompt": "When asked for his p(doom)",
-       "stance": "concerned",
-       "start": 2.5,
-       "end": 25.3,
-       "quoteStart": 2.8,
-       "transcript": "owski debating P Doom right I have a 99.999 maybe per P Doom over the next 40 years we've practically already lost this game unless something genuinely super unlikely happens",
-       "snippetUrl": "https://storage.googleapis.com/snippysaurus-clips/clips/ai-risk/Hes10uWGP7Y/aq0326.mp4"
-      },
-      {
-       "id": "c0627",
-       "text": "I'm additionally not optimistic about the societal response. I don't think we have mechanisms in culture, governance, all that kind of stuff that are going to respond to this in the very precise way that would let you escape almost certain doom.",
-       "prompt": "Asked whether Liron's recap of his very high p(doom) is right or what he would add",
-       "stance": "concerned",
-       "start": 3046.9,
-       "end": 3097.5,
-       "quoteStart": 3070.3,
-       "transcript": "NE this so to recap you basically have a very owski in position which is similar to my own you're projecting forward you think we're going to get get AGI you see a lot of different outcomes where the AGI just optimizes for some future that's not what we want you're not optimistic about alignment and so you just have a very high P doom and it sucks is that a good recap or what would you add I'm additionally not optimistic about the societal response I don't think we have mechanisms in culture governance all that kind of stuff that are going to respond to this in the very very precise way that would let you escape almost certain Doom okay so last question what do you",
-       "snippetUrl": "https://storage.googleapis.com/snippysaurus-clips/clips/ai-risk/Hes10uWGP7Y/c0627.mp4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Rational Animations",
-   "role": "YouTube channel on AI safety & rationality",
-   "group": "Media, hosts & commentators",
-   "videos": [
-    {
-     "id": "0bnxF9YfyFI",
-     "title": "What happens if AI just keeps getting smarter?",
-     "channel": "Rational Animations",
-     "published": "2025-05-02",
-     "quotes": [
-      {
-       "id": "aq0260",
-       "text": "If we do reach this point [where AIs are incomprehensible machine gods], probably humanity would go extinct for the same reason we drove so many other species extinct: not because we wanted to wipe them out, but because we were busy reshaping the world and it wasn't worth our effort to keep them around.",
-       "prompt": "",
-       "stance": "concerned",
-       "start": 126.9,
-       "end": 142.1,
-       "quoteStart": 127.2,
-       "transcript": "If we do reach this point, probably humanity would go extinct for the same reason we drove so many other species extinct: not because we wanted to wipe them out, but because we were busy reshaping the world and it wasn't worth our effort to keep them around.",
-       "snippetUrl": "https://storage.googleapis.com/snippysaurus-clips/clips/ai-risk/0bnxF9YfyFI/aq0260.mp4"
-      },
-      {
-       "id": "aq0261",
-       "text": "We cannot simply ignore the problem—just hoping for powerful AIs to not hurt us literally means gambling the fate of our entire species.",
-       "prompt": "",
-       "stance": "concerned",
-       "start": 727.5,
-       "end": 737.6,
-       "quoteStart": 727.8,
-       "transcript": "important things to consider. We cannot simply ignore the problem - just hoping for powerful AIs to not hurt us literally means gambling the fate of our entire species.",
-       "snippetUrl": "https://storage.googleapis.com/snippysaurus-clips/clips/ai-risk/0bnxF9YfyFI/aq0261.mp4"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "name": "Ezra Klein",
    "role": "Host, The Ezra Klein Show (NYT)",
    "group": "Media, hosts & commentators",
@@ -2660,32 +2586,6 @@
        "quoteStart": 320.6,
        "transcript": "mhm Fraser Kane what is your P Doom I would say it's about 50% okay wow can you unpack that a",
        "snippetUrl": "https://storage.googleapis.com/snippysaurus-clips/clips/ai-risk/1u07Q7WUVWo/aq0209.mp4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Gaëtan Selle",
-   "role": "Host, The Flares (YouTube)",
-   "group": "Media, hosts & commentators",
-   "videos": [
-    {
-     "id": "_sksNkjT-wA",
-     "title": "AI Will Kill Us All — Liron Shapira on The Flares",
-     "channel": "Doom Debates",
-     "published": "2024-12-27",
-     "quotes": [
-      {
-       "id": "c0684",
-       "text": "I see the problem. I am actually a doomer. I think we don't have a lot of probability to survive during my lifetime, but I can't live my life thinking this. It's too hard.",
-       "prompt": "",
-       "stance": "concerned",
-       "start": 2151.2,
-       "end": 2168.1,
-       "quoteStart": 2151.5,
-       "transcript": "myself I kind of I see the problem I am actually a Doomer I think we don't have a lot of yeah probability to survive and during my lifetime but I can't leave my life thinking this it's too too hard",
-       "snippetUrl": "https://storage.googleapis.com/snippysaurus-clips/clips/ai-risk/_sksNkjT-wA/c0684.mp4"
       }
      ]
     }
@@ -2764,32 +2664,6 @@
        "quoteStart": 3787.6,
        "transcript": ">> Okay. By the way, I haven't had you on my show so I haven't had a chance to ask do you personally have a P Doom. Um I mean it's somewhere between it's it's somewhere between five and 99%.",
        "snippetUrl": "https://storage.googleapis.com/snippysaurus-clips/clips/ai-risk/lRITRf-jH1g/c0594.mp4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Nate Hagens",
-   "role": "Host, The Great Simplification",
-   "group": "Media, hosts & commentators",
-   "videos": [
-    {
-     "id": "7Y_1_RmCJmA",
-     "title": "Why AI Development Is Not What You Think with Connor Leahy | TGS 184",
-     "channel": "Nate Hagens",
-     "published": "2025-06-25",
-     "quotes": [
-      {
-       "id": "bm057",
-       "text": "She just doesn't understand these risks that we face. So the first step is to make more people aware of the loss in jobs, the loss in autonomy, the fact that ASI could extinct us all, the loss of identity and the cognitive entropy that AI is gonna do.",
-       "prompt": "",
-       "stance": "concerned",
-       "start": 4070.0,
-       "end": 4101.4,
-       "quoteStart": 4070.3,
-       "transcript": "Um, I. And she said, oh boy, I wish I had some extra money, because if I did, I would put it into the market because AI is gonna make everyone so rich. Um, she just doesn't understand these risks that we face. So the first step is to make more people aware of the, loss in jobs, the loss in autonomy, the fact that a SI could, extinct us all, the loss of identity and the cognitive, um, entropy that AI is gonna do.",
-       "snippetUrl": "https://storage.googleapis.com/snippysaurus-clips/clips/ai-risk/7Y_1_RmCJmA/bm057.mp4"
       }
      ]
     }
