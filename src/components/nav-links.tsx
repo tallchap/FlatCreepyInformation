@@ -1,7 +1,13 @@
 "use client";
 
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { ChevronDown } from "lucide-react";
+
+const resources = [
+  { href: "/resources/quotes", label: "Quotes", description: "What people say about AI extinction risk" },
+];
 
 const links = [
   { href: "/chat", label: "Chat" },
@@ -41,6 +47,45 @@ export function NavLinks() {
           </Link>
         );
       })}
+      <ResourcesMenu pathname={pathname} />
     </nav>
+  );
+}
+
+function ResourcesMenu({ pathname }: { pathname: string }) {
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+  const active = pathname.startsWith("/resources");
+  useEffect(() => setOpen(false), [pathname]);
+  useEffect(() => {
+    if (!open) return;
+    const onDown = (e: MouseEvent) => { if (!ref.current?.contains(e.target as Node)) setOpen(false); };
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") setOpen(false); };
+    document.addEventListener("mousedown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => { document.removeEventListener("mousedown", onDown); document.removeEventListener("keydown", onKey); };
+  }, [open]);
+  return (
+    <div className="site-menu" ref={ref} onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)}>
+      <button
+        type="button"
+        className={active ? "site-link active" : "site-link"}
+        aria-haspopup="true"
+        aria-expanded={open}
+        onClick={() => setOpen((o) => !o)}
+      >
+        Resources <ChevronDown size={13} aria-hidden="true" style={{ transform: open ? "rotate(180deg)" : undefined }} />
+      </button>
+      {open && (
+        <div className="site-menu-panel" role="menu">
+          {resources.map((r) => (
+            <Link key={r.href} href={r.href} role="menuitem" className="site-menu-item" aria-current={pathname === r.href ? "page" : undefined}>
+              <strong>{r.label}</strong>
+              <span>{r.description}</span>
+            </Link>
+          ))}
+        </div>
+      )}
+    </div>
   );
 }
