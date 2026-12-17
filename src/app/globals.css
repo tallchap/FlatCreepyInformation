@@ -306,6 +306,8 @@ video::-webkit-media-controls-picture-in-picture-button {
 .site-main{padding:24px 48px}
 @media(max-width:900px){.site-header{padding:0 24px}.site-main{padding:20px 24px}.site-brand{font-size:32px}.site-link{padding:9px 12px;font-size:12px}}
 @media(max-width:650px){.site-header{height:auto;min-height:111px;flex-direction:column;justify-content:center;gap:12px;padding:14px 18px 12px}.site-brand{font-size:27px;gap:8px}.site-brand img{height:38px;width:35px}.site-links{gap:2px}.site-link{font-size:11px;padding:7px 13px}.site-main{padding:15px 18px}}
+/* Phones: all five items (Chat, Search, Browse, Resources, Daily) stay on screen; the row wraps rather than clipping. */
+@media(max-width:480px){.site-links{flex-wrap:wrap;justify-content:center;gap:0}.site-link{padding:7px 8px}.site-menu>.site-link svg{display:none}}
 
 /* Cream page surface — the Browse look (src/components/browse/browse.module.css), shared by Chat, Search and
    Transcribe and mirrored by Snippy Daily (tallchap/snippy-daily-clips site/public/public.css). It bleeds 16px into
