@@ -1,0 +1,2726 @@
+{
+ "groups": [
+  "AI & tech industry leaders",
+  "AI researchers & safety",
+  "Policy & government",
+  "Science, academia & authors",
+  "Media, hosts & commentators",
+  "Entertainment & culture",
+  "Students & the public"
+ ],
+ "people": [
+  {
+   "name": "Elon Musk",
+   "role": "CEO, Tesla & SpaceX; founder, xAI",
+   "group": "AI & tech industry leaders",
+   "videos": [
+    {
+     "id": "kzlUyrccbos",
+     "title": "Elon Musk Answers Your Questions! | SXSW 2018",
+     "channel": "SXSW",
+     "published": "2018-03-12",
+     "quotes": [
+      {
+       "id": "c0499",
+       "text": "We have to figure out some way to ensure that the advent of digital superintelligence is one which is symbiotic with humanity. I think that's the single biggest existential crisis that we face and the most pressing one.",
+       "prompt": "Q&A answer at SXSW about steering through AI",
+       "stance": "concerned",
+       "start": 2216.0,
+       "end": 2233.0,
+       "quoteStart": 2216.3,
+       "transcript": "So the rate of improvement is really dramatic we have to figure out some way to ensure that The advent of digital super intelligence is one which is Symbiotic with humanity, I think that's the single biggest existential crisis that we face and the most pressing one"
+      }
+     ]
+    },
+    {
+     "id": "2C-A797y8dA",
+     "title": "NGA 2017 SUMMER MEETING — Introducing the New Chair's Initiative \"Ahead of the Curve\"",
+     "channel": "National Governors Association",
+     "published": "2017-07-15",
+     "quotes": [
+      {
+       "id": "aq0072",
+       "text": "In my opinion, it is the biggest risk that we face as a civilization: artificial intelligence.",
+       "prompt": "When a governor asked him to confirm that AI is the fundamental existential risk facing civilization",
+       "stance": "concerned",
+       "start": 4579.3,
+       "end": 4599.3,
+       "quoteStart": 4592.6,
+       "transcript": "I wanted to go back, and just briefly, because I think I wrote this down, that you said that artificial intelligence is the fundamental existential risk facing civilization. Did I get that close enough? In my opinion, it is the biggest risk that we face as a civilization, is artificial intelligence."
+      }
+     ]
+    },
+    {
+     "id": "fqZV1vetEwI",
+     "title": "Elon Musk compares AI efforts to “Summoning the Demon” 2014",
+     "channel": "Business NL",
+     "published": "2015-07-05",
+     "quotes": [
+      {
+       "id": "c0699",
+       "text": "I think we should be very careful about artificial intelligence. If I would guess at what our biggest existential threat is, it's probably that.",
+       "prompt": "Asked for his thoughts on artificial intelligence and whether it is ready for prime time",
+       "stance": "concerned",
+       "start": 3628.1,
+       "end": 3663.5,
+       "quoteStart": 3647.0,
+       "transcript": "wife answers short hi my name is Bob in view of its potential to be possibly the biggest game change or ever do you have any plans to enter the field of artificial intelligence and in general what are your thoughts on it do you think it's even close to being ready for prime time I think we should be very careful about artificial intelligence if I would guess at what our biggest existential threat is it's probably that"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dario Amodei",
+   "role": "CEO, Anthropic",
+   "group": "AI & tech industry leaders",
+   "videos": [
+    {
+     "id": "5GtVrk00eck",
+     "title": "Why Anthropic's Founder Left Sam Altman’s OpenAI",
+     "channel": "Fortune Magazine",
+     "published": "2023-09-27",
+     "quotes": [
+      {
+       "id": "aq0120",
+       "text": "As we go into models that have the key property of agency, which means that they don't just output text, but they can do things [...], then I think we have to worry about them becoming too autonomous and it being hard to stop or control what they do. And I think the extreme end of that is concerns about existential risk.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 654.2,
+       "end": 674.9,
+       "quoteStart": 654.5,
+       "transcript": "And then as we go into models that have the key property of agency, which means that they don't just output text, but they can do things. Whether it's with a robot or on the Internet, then I think we have to worry about them becoming too autonomous and it being hard to stop or control what they do. And I think the extreme end of that is concerns about existential risk."
+      }
+     ]
+    },
+    {
+     "id": "Nlkk3glap_U",
+     "title": "Dario Amodei (Anthropic CEO) - The Hidden Pattern Behind Every AI Breakthrough",
+     "channel": "Dwarkesh Patel",
+     "published": "2023-08-08",
+     "quotes": [
+      {
+       "id": "c0638",
+       "text": "When I think of why am I scared, there's a few things I think of. One is the thing that's really hard to argue with: there will be powerful models. They will be agentic. We're getting towards them. If such a model wanted to wreak havoc and destroy humanity or whatever, we have basically no ability to stop it. If that's not true, at some point we will reach the point where it's true as we scale the models. So that definitely seems to be the case.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 4544.9,
+       "end": 4583.3,
+       "quoteStart": 4545.2,
+       "transcript": "as bad or just as unpredictable. When I think of why am I scared, there’s a few things I think of — One is, the thing that's really hard to argue with is: There will be powerful models. They will be agentic. We're getting towards them. If such a model wanted to wreak havoc and destroy humanity or whatever, we have basically no ability to stop it. If that's not true, at some point we will reach the point where it's true as we scale the models. So that definitely seems to be the case. A second thing that seems to be the case is"
+      }
+     ]
+    },
+    {
+     "id": "Otz0AZ0IFi0",
+     "title": "#3 - Dr Dario Amodei on OpenAI and how AI will change the world for good and ill",
+     "channel": "The 80,000 Hours Podcast",
+     "published": "2018-08-24",
+     "quotes": [
+      {
+       "id": "c0639",
+       "text": "At the extreme end is the Nick Bostrom-style fear that an AGI could destroy humanity, and I can't see any reason in principle why that couldn't happen if it was sufficiently powerful and safety had been handled sufficiently badly. That's definitely something that can happen.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 1109.9,
+       "end": 1138.1,
+       "quoteStart": 1110.2,
+       "transcript": "think you know at the at the at the extreme end is the kind of Nick Nick Bostrom style fear that an AGI could destroy humanity and I can't see any reason in principle why that couldn't happen if it was sufficient it was sufficiently powerful and you know like safety had been handled sufficiently badly that is that's definitely something that that can happen you know"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Emmett Shear",
+   "role": "Co-founder, Twitch; former interim CEO, OpenAI",
+   "group": "AI & tech industry leaders",
+   "videos": [
+    {
+     "id": "jZ2xw_1_KHY",
+     "title": "Emmett Shear Reacts To AI Doom Theories",
+     "channel": "The Logan Bartlett Show",
+     "published": "2023-06-22",
+     "quotes": [
+      {
+       "id": "aq0186",
+       "text": "My p(doom), my probability of doom, is like my bid-ask spread, and that's pretty high because I have a lot of uncertainty, but I would say it's between like 5 and 50, so there's a wide spread.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 466.9,
+       "end": 485.2,
+       "quoteStart": 467.2,
+       "transcript": "um and so uh as a result like my P Doom my probability of Doom is like my bid ask spread and that's pretty high because I have a lot of uncertainty but I would say it's like between like 5 and 50 D so there's a wide spread which I"
+      }
+     ]
+    },
+    {
+     "id": "ICnFtfN-sUc",
+     "title": "Emmett Shear on the Future of AI and YC Days with Sam Altman",
+     "channel": "Full Episodes",
+     "published": "2023-06-16",
+     "quotes": [
+      {
+       "id": "aq0219",
+       "text": "Extincting humans is bad enough. It's like potential destruction of all value in the light cone, not just for us but for any species caught in the wake of the explosion. It's like a universe-destroying bomb.",
+       "prompt": "Responding to the suggestion that AI doom means human-level extinction",
+       "stance": "concerned",
+       "start": 6854.6,
+       "end": 6894.4,
+       "quoteStart": 6876.2,
+       "transcript": "so there's a wide spread which I think Paul Cristiano Paul Christiano who handled uh you know a lot of the stuff within open AI I think said 25 to 50. it seems like if you if you talk to most AI yeah researchers there's some preponderance of people that's that percentage that should cause you to your pants but it's human level Extinction I think yeah because no it's not a human level Extinction it's such extincting humans is bad enough it's like potential destruction of all value in the light code like like not just for us but for any species caught in the wake of the explosion like uh it's like a universe destroying bomb"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sam Altman",
+   "role": "CEO, OpenAI",
+   "group": "AI & tech industry leaders",
+   "videos": [
+    {
+     "id": "2my-NU6LuCM",
+     "title": "Altman: AI Beyond Human Control “Absolutely” Possible, Vows Safeguards | Titans and Disruptors",
+     "channel": "Fortune Magazine",
+     "published": "2026-09-12",
+     "quotes": [
+      {
+       "id": "aq0215",
+       "text": "I think it is unacceptable to be taking a 10% chance of killing everybody by the end of the decade.",
+       "prompt": "When asked whether Anthropic staff are right that AI has a greater than 10% chance of killing us all by the end of the decade",
+       "stance": "concerned",
+       "start": 154.9,
+       "end": 197.4,
+       "quoteStart": 190.4,
+       "transcript": "interesting moment, but ensuringthat it benefits all of humanity is definitely not a given, andwe got a sense of that online this week when a former OpenAIemployee, Jacob Coxon, went viral for saying he was quittinghis job at Anthropic because the people building AI earnestlybelieve it could kill us all by the end of the decade. And thenone of his other Anthropic buddies chimed in and said,\"He's totally right. We do earnestly believe that, and itcould be by greater than 10% chance that it kills us all bythe end of the decade. Are they right? I think it is unacceptable to betaking like a 10% chance of killing everybody by the end ofthe decade. Obviously, I think"
+      }
+     ]
+    },
+    {
+     "id": "rF0tQtDMwHM",
+     "title": "OpenAI CEO Sam Altman: AI Warfare, Freedom & Immortality | MD MEETS Episode #1",
+     "channel": "MDMEETS - Essential Talks with Mathias Döpfner",
+     "published": "2025-10-01",
+     "quotes": [
+      {
+       "id": "aq0095",
+       "text": "That's still my view.",
+       "prompt": "When asked if he still believes that superhuman machine intelligence is the biggest threat to the existence of mankind",
+       "stance": "concerned",
+       "start": 1454.9,
+       "end": 1483.5,
+       "quoteStart": 1477.4,
+       "transcript": ">> We spoke about the big and real problems and the small problems that we should neglect. In 2015, you wrote in your blog, I quote, \"The development of superhuman machine intelligence is the biggest threat for the existence of mankind.\" As a consequence, you call for more regulation. Is that still your view or did you change your mind? >> Um, that's still my view. M"
+      }
+     ]
+    },
+    {
+     "id": "dVTxt5K8YZo",
+     "title": "Sam Altman Speaks Out About What Happened at OpenAI | What Now? with Trevor Noah Podcast",
+     "channel": "What Now? with Trevor Noah",
+     "published": "2024-09-05",
+     "quotes": [
+      {
+       "id": "aq0038",
+       "text": "I think we do as a world need to stare that in the face. [...] This idea that there is catastrophic or potentially even existential risk [...] just because we can't precisely define it doesn't mean we get to ignore it either.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 3810.4,
+       "end": 3830.8,
+       "quoteStart": 3810.7,
+       "transcript": "but I think we do as a world need to stare that in the face. Maybe not that specific case, but this idea that there is catastrophic or potentially even existential risk in a way that just because we can't precisely define it doesn't mean we get to ignore it either."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Emad Mostaque",
+   "role": "Founder, Stability AI",
+   "group": "AI & tech industry leaders",
+   "videos": [
+    {
+     "id": "Y4JW5eWEFHk",
+     "title": "Emad Mostaque Has A 50% P(Doom) & A Plan To Lower It",
+     "channel": "Doom Debates",
+     "published": "2026-04-21",
+     "quotes": [
+      {
+       "id": "aq0314",
+       "text": "But realistically, as I said, my p(doom), I find it difficult to see how it will drop below 30% even. It's just a really, really hard problem.",
+       "prompt": "When asked about his p(doom) if everyone adopted his plan",
+       "stance": "concerned",
+       "start": 5946.8,
+       "end": 5958.2,
+       "quoteStart": 5947.1,
+       "transcript": "But realistically, as I said, my PDoom, I find it difficult to see how it will drop below 30% even. It's just a really, really hard problem. Um, and it needs"
+      }
+     ]
+    },
+    {
+     "id": "1CEXVcVEBAc",
+     "title": "How AI Will Change Everything in the Next 1,000 Days",
+     "channel": "The Next Big Idea Podcast",
+     "published": "2026-03-16",
+     "quotes": [
+      {
+       "id": "aq0057",
+       "text": "My p(doom), my probability of doom, is 50%. Because these AIs are horrifically misaligned.",
+       "prompt": "When asked if he would stop AI capability where it is today",
+       "stance": "concerned",
+       "start": 2764.7,
+       "end": 2802.2,
+       "quoteStart": 2795.0,
+       "transcript": "successful on. You said earlier that the current AI we have today is powerful enough to effectively solve most of the problems that we have or or I may be expanding on what you said earlier, but it's we already have AI that's capable of operating at a level that's better than humans at almost almost every task. And there's a there's a diffusion process. There's a refinement process. If you had a magic wand, would you stop [clears throat] AI capability where it is today? My P doom, my probability of doom is 50%. Because these AIs are horrifically misaligned. Again, they're"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mustafa Suleyman",
+   "role": "CEO, Microsoft AI; co-founder, DeepMind",
+   "group": "AI & tech industry leaders",
+   "videos": [
+    {
+     "id": "YTrBz6Z5c0E",
+     "title": "Mustafa Suleyman sets out Microsoft AI's goal of 'humanist superintelligence' | FT Interview ",
+     "channel": "Financial Times",
+     "published": "2026-02-12",
+     "quotes": [
+      {
+       "id": "aq0298",
+       "text": "If we just accelerate and cut all those corners, then we're really taking a massive risk with the future of our species, that I've been on record talking about for many, many, many years.",
+       "prompt": "On the tension between racing and making sure superintelligence is safe",
+       "stance": "concerned",
+       "start": 467.3,
+       "end": 515.9,
+       "quoteStart": 502.5,
+       "transcript": ">> Do you think that there are two conflicting forces here? One is speed because you are in a in a race and the other is what you're talking about is ensuring that it's safe, ensuring that it is, you know, aligned, that it's you also talk about containment. How do you deal with these two conflicting forces? I mean, they're definitely in tension and I think that we have to make a decision as a species to prioritize the creating superintelligences and AGIs that are aligned and that care about humans and want to protect humans and drive human well-being. And if we just accelerate then and cut all those corners, then we're really taking a a massive risk with the future of our species that I've been on record talking about for many, many, many years. Do you"
+      }
+     ]
+    },
+    {
+     "id": "lSShMt11y_w",
+     "title": "How to get Washington and Silicon Valley to tame AI | Mustafa Suleyman",
+     "channel": "80,000 Hours",
+     "published": "2023-09-25",
+     "quotes": [
+      {
+       "id": "aq0143",
+       "text": "I think that's, in itself, a serious risk. I'm giving a nontrivial percentage to some kind of existential threat over a decade. So I take it very seriously.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 435.6,
+       "end": 448.9,
+       "quoteStart": 435.9,
+       "transcript": "And I think that's like, in itself, a serious risk that I'm giving a nontrivial percentage to some kind of existential threat over a decade. So just I take it very seriously. I'm not trying to trivialize it or anything."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Vitalik Buterin",
+   "role": "Co-founder, Ethereum",
+   "group": "AI & tech industry leaders",
+   "videos": [
+    {
+     "id": "hxlcQzvnmWI",
+     "title": "VITALIK vs. AI DOOMER — Will “d/acc” Protect Humanity from Superintelligent AI?",
+     "channel": "Doom Debates",
+     "published": "2025-08-12",
+     "quotes": [
+      {
+       "id": "aq0406",
+       "text": "His worldview was definitely one of the worldviews that I consider very plausible, and it's definitely something that worries me.",
+       "prompt": "When asked what he thinks of Eliezer Yudkowsky's thesis that if anyone builds superintelligent AI, everyone dies",
+       "stance": "concerned",
+       "start": 447.7,
+       "end": 469.9,
+       "quoteStart": 457.4,
+       "transcript": "quite positive. What do you think of Elazar's thesis that if anyone builds it, everyone dies referring to super intelligent AI? >> Uh it's uh you know his worldview was definitely one of the worldviews that uh I consider very plausible and uh it's uh definitely something that worries me."
+      },
+      {
+       "id": "aq0407",
+       "text": "About 12% right now.",
+       "prompt": "When asked for his p(doom)",
+       "stance": "concerned",
+       "start": 537.5,
+       "end": 561.1,
+       "quoteStart": 556.8,
+       "transcript": ">> Agreed. So we're heading into the real meat of the discussion here. Let's kick it off with the number one question that everybody wants to know. You ready for this? >> Ready. What's your >> Vitalik Bdderin? What's your P Doom? >> About 12% right now."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bill Gates",
+   "role": "Co-founder, Microsoft",
+   "group": "AI & tech industry leaders",
+   "videos": [
+    {
+     "id": "AbMxbgIahtE",
+     "title": "Bill Gates says it’s ‘not enough to have a kill switch’ for AI: Full interview",
+     "channel": "NBC News",
+     "published": "2026-09-27",
+     "quotes": [
+      {
+       "id": "aq0035",
+       "text": "No, it's not a hoax at all.",
+       "prompt": "Asked whether warnings that AI poses an existential risk to humanity, which President Trump called a hoax, are a hoax",
+       "stance": "concerned",
+       "start": 1289.0,
+       "end": 1307.5,
+       "quoteStart": 1304.4,
+       "transcript": ">> As you know, President Trump recently posted, AI taking over the world, destroying humanity, and all other things bad is a hoax. Do you believe these warnings about AI posing potentially existential risk to humanity is a hoax? >> No, it's not a hoax at all, but the"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Demis Hassabis",
+   "role": "CEO, Google DeepMind; Nobel laureate",
+   "group": "AI & tech industry leaders",
+   "videos": [
+    {
+     "id": "yZFTyWB96Zg",
+     "title": "#475 – Demis Hassabis: Future of AI, Simulating Reality, Physics and Video Games",
+     "channel": "MindVoice Production",
+     "published": "2026-07-06",
+     "quotes": [
+      {
+       "id": "c0573",
+       "text": "I don't have a p(doom) number. The reason I don't is because I think it would imply a level of precision that is not there. [...] What I would say is it's definitely non-zero, and it's probably non-negligible. So that in itself is pretty sobering.",
+       "prompt": "Asked by Lex Fridman for his p(doom)",
+       "stance": "concerned",
+       "start": 7481.8,
+       "end": 7517.5,
+       "quoteStart": 7490.0,
+       "transcript": ">> What's your uh ridiculous question? What's your P doom? Probability the human civilization destroys itself? >> Well, look, I I don't have a >> [laughter] >> it's a you know, I don't have a P doom number. The reason I don't is because I think it's would imply a level of precision that is not there. So, like I don't know how people are getting their P doom numbers. I think it's a kind of a little bit of a ridiculous notion because um what I would say is it's definitely non-zero, and it's probably non-negligible. So, that in itself is pretty sobering. And my my view is it's"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Geoffrey Hinton",
+   "role": "Nobel laureate; “Godfather of AI”",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "njENAjotTJU",
+     "title": "'We've begun to realize just how dangerous' AI is, says Nobel laureate | Hanomansing Tonight",
+     "channel": "CBC News",
+     "published": "2026-09-18",
+     "quotes": [
+      {
+       "id": "c0570",
+       "text": "I'd say it is very worrying, and it's sort of sad that in order to send the warning to people who won't listen, we have to keep saying, 'Look, there's a chance this could wipe us all out.' And that is very worrying for young people.",
+       "prompt": "Asked what he would say to a caller who is despairing about AI",
+       "stance": "concerned",
+       "start": 439.6,
+       "end": 475.2,
+       "quoteStart": 462.4,
+       "transcript": ">> One final question, Geoffrey, and I don't ask it glibly. I I host a radio program on CBC Cross Country Checkup. And our very first caller last week when we asked for questions on AI, sounded like she had despair in her voice. And she said that she doesn't even want to see the news to read the articles about AI because they worry her so much. What would you say to her? >> I'd say it is very worrying and it's sort of sad that in order to send the warning to people who won't listen, we have to keep saying, \"Look, there's a chance this could wipe us all out.\" And that is very worrying for young people."
+      }
+     ]
+    },
+    {
+     "id": "KqKBy--w7qk",
+     "title": "(Eh)I: Artificial Intelligence in the Canadian Context",
+     "channel": "Massey College",
+     "published": "2026-02-27",
+     "quotes": [
+      {
+       "id": "aq0340",
+       "text": "I think we've already seen agentic LLMs that can create sub-goals, that create the sub-goal of staying alive so they can achieve their other goals. So I think the existential threat is very real. We've seen them blackmailing people so they can stay alive.",
+       "prompt": "When asked what evidence would make him more optimistic about AI risk",
+       "stance": "concerned",
+       "start": 3362.3,
+       "end": 3418.9,
+       "quoteStart": 3399.1,
+       "transcript": "Professor Hinton, you've become one of the most prominent voices warning about the risks of AI, both economically and socially, but also existentially. Nick, you've been pretty clear that you think that these lattermost fears are overstated in some ways, at least for LLMs as they exist today. Um, so I don't, we're all in agreement. I don't want to, you know, stir the pot too much at the end of the day, but, uh, what would it take to make either of you change your minds? So what evidence or development would make you professor Anton more optimistic and Nick you more concerned? >> So I think we've already seen LLMs that agentic LMS that can create sub goals that create the sub goal of staying alive so they can achieve their other goals. Um so I think the existential threat is very real. We've seen them blackmailing people so they can stay alive. Um"
+      }
+     ]
+    },
+    {
+     "id": "sitHS6UDMJc",
+     "title": "Possible End of Humanity from AI?  Geoffrey Hinton at MIT Technology Review's EmTech Digital",
+     "channel": "Tech Interviews",
+     "published": "2023-05-04",
+     "quotes": [
+      {
+       "id": "c0650",
+       "text": "If you take the existential risk seriously, as I now do, I used to think it was way off, but I now think it's serious and fairly close. It might be quite sensible to just stop developing these things any further.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 1449.4,
+       "end": 1467.5,
+       "quoteStart": 1449.7,
+       "transcript": "I'm saying yeah so I think if you take the existential risk seriously as I now do I used to think it was way off but I now think it's serious and fairly close um it might be quite sensible to just stop developing these things any further"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nate Soares",
+   "role": "President, MIRI; co-author, If Anyone Builds It, Everyone Dies",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "1Azhdv_uvE0",
+     "title": "Here’s How Superintelligent AI Could Escape Human Control | Nate Soares",
+     "channel": "American Thought Leaders - The Epoch Times",
+     "published": "2026-10-10",
+     "quotes": [
+      {
+       "id": "aq0333",
+       "text": "These smarter, more general systems that would be able to outstrip all of us, where no one knows how to make them good [...] no one should make that because, clearly from the evidence, it would go rogue and it would kill all of us.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 2673.9,
+       "end": 2692.6,
+       "quoteStart": 2674.2,
+       "transcript": "these uh smarter, more generalsystems that would be able to outstrip all of us where no one knows how to makethem good where I thinkour incentives are actually aligned on like no one should make that because itwould, you know, clearly from the evidence it would go rogue and it wouldkill all of us."
+      },
+      {
+       "id": "c0475",
+       "text": "I think that's a good question to ask because I think it reveals that the answer \"we're going to keep racing ourselves\" just can't really be the answer when you are dealing with the extinction of all humanity at very high odds if you race yourself.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 3006.7,
+       "end": 3022.8,
+       "quoteStart": 3007.0,
+       "transcript": "And I think that's a good question toask because I think it reveals that the answer we're going to keep racingourselves just can't really be the answerwhen you are dealing with the extinction of all humanity at very high odds if yourace yourself."
+      }
+     ]
+    },
+    {
+     "id": "KSKZMsxxg7M",
+     "title": "EP 6: The AI Doomers",
+     "channel": "Longview",
+     "published": "2025-11-06",
+     "quotes": [
+      {
+       "id": "c0601",
+       "text": "It would be pretty surprising if we made machines that were smarter than everybody, that could think faster, that never need to sleep, that never need to eat, that can copy themselves, if they sort of didn't wind up in control of where the future goes.",
+       "prompt": "Asked whether a superintelligent AI would shape the world as humans have",
+       "stance": "concerned",
+       "start": 2318.2,
+       "end": 2349.7,
+       "quoteStart": 2337.6,
+       "transcript": "us. Right, and so the same way that human beings ended up massively shaping this world through what we believe, through what we want, through us trying to accomplish the goals that we have, you're saying it's hard to imagine a future where a superintelligent AI would not do something similar. Yeah, and it would it would be pretty surprising if, you know, we made machines that were smarter than everybody, that could think faster, that never need to sleep, that never need to eat, that can copy themselves, if they sort of didn't wind up in control of where the future goes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Connor Leahy",
+   "role": "CEO, Conjecture",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "MmKyFLu6z80",
+     "title": "Safeguarding AI with Connor Leahy | Practivist Pod",
+     "channel": "MSW Media",
+     "published": "2026-09-29",
+     "quotes": [
+      {
+       "id": "c0607",
+       "text": "Superintelligence is an agent. It's not a tool. It's not a weapon. It's an adversary. It's a thing that will actively take actions against you. It will break out. It will defy you. You can't control something like this. There is no way.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 1506.7,
+       "end": 1525.4,
+       "quoteStart": 1507.0,
+       "transcript": "intelligence is not like this. Youcan't. Super intelligence is an agent. It's not a tool. It's not a weapon. It'san adversary. It's a thing that will actively take actions against you. Itwill break out. It will defy you. You can't control something like this. Thereis no way. So therefore, we have to stop"
+      }
+     ]
+    },
+    {
+     "id": "SinI1Y8YsNc",
+     "title": "Superintelligence is coming. Should we let it? | Equity Podcast",
+     "channel": "TechCrunch",
+     "published": "2026-09-09",
+     "quotes": [
+      {
+       "id": "aq0422",
+       "text": "I don't think we have much time left. I think it is the end game. I think we are very, very close to the end. Superintelligence will exist soon, and if it does in the current context, then that is in fact game over.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 1473.6,
+       "end": 1487.4,
+       "quoteStart": 1473.9,
+       "transcript": "this. >> Yes. I mean, the truth is I don't think we have much time left. I think it is the end game. I think we are very, very close to the end. Um superintelligence will exist soon, and if it does in the current context, then that is in fact game over."
+      }
+     ]
+    },
+    {
+     "id": "OgZc-rZC5nU",
+     "title": "“AI has already turned on humans many times!” | Connor Leahy",
+     "channel": "This Is The World",
+     "published": "2026-08-27",
+     "quotes": [
+      {
+       "id": "c0562",
+       "text": "Then just one day it's over and we're just not in control anymore. [...] The point of no return of where we've lost control, I think, is actually quite a bit before we go fully extinct. I think we will already have lost control quite a while before.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 1109.7,
+       "end": 1128.9,
+       "quoteStart": 1110.0,
+       "transcript": "then just one day it's over and we're just not in control anymore. And what happens after that? I don't know. It's kind of impossible to know, but it doesn't matter because the point of no return of where we've lost control, I think is actually quite a bit before we go fully extinct. I think we will already have lost control quite a while before."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Eliezer Yudkowsky",
+   "role": "Co-founder, MIRI; co-author, If Anyone Builds It, Everyone Dies",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "xjH2B_sE_RQ",
+     "title": "YUDKOWSKY + WOLFRAM ON AI RISK.",
+     "channel": "Machine Learning Street Talk",
+     "published": "2024-11-11",
+     "quotes": [
+      {
+       "id": "c0647",
+       "text": "I think the term risk is understating it. If there were an asteroid straight on course for Earth, we wouldn't call that asteroid risk; they'd call that impending asteroid ruin, or something like that.",
+       "prompt": "Asked how much of a risk AI is to humanity",
+       "stance": "concerned",
+       "start": 149.8,
+       "end": 184.1,
+       "quoteStart": 167.2,
+       "transcript": "absolute honor to have you both on mlst thank you so much for joining us today we're going to have a discussion all about AI existential risk and um elza first if you wouldn't mind could you just spend about five minutes talking about how much of a risk is AI to humanity I think the term risk is understating it if there were an asteroid straight on course for Earth uh we wouldn't call that asteroid risk they'd call that impending asteroid ruin or something like that and I think that"
+      }
+     ]
+    },
+    {
+     "id": "xkQSiS8hpZA",
+     "title": "Will AI Destroy Us? - AI Virtual Roundtable",
+     "channel": "Coleman Hughes",
+     "published": "2023-07-28",
+     "quotes": [
+      {
+       "id": "c0649",
+       "text": "It's a certainty on the present tech, is the way I would put it. Like, if that happened tomorrow, then, you know, modulo Cromwell's rule, never say certain.",
+       "prompt": "Asked whether it is certain that machines smarter than us would make our annihilation part of their business",
+       "stance": "concerned",
+       "start": 1944.0,
+       "end": 1980.2,
+       "quoteStart": 1965.4,
+       "transcript": "um so let's stipulate Eleazar that we're going to get to machines that can do all of that and then the question is what are they going to do is it a certainty that they will make our Annihilation part of their business is it a possibility is it an unlikely possibility I think your view is that it's a certainty I've never really understood that part it's a certainty on the present Tech is the way I would put it like if that happened so it's own particular like if that happened tomorrow then you know modulo cromwell's rule never say certain"
+      }
+     ]
+    },
+    {
+     "id": "41SUp-TRVlg",
+     "title": "Eliezer Yudkowsky - Why AI Will Kill Us, Aligning LLMs, Nature of Intelligence, SciFi, & Rationality",
+     "channel": "Dwarkesh Patel",
+     "published": "2023-04-06",
+     "quotes": [
+      {
+       "id": "c0616",
+       "text": "If we were on a sane planet, what the sane planet does at this point is shut it all down and work on human intelligence enhancement. I don't think we're going to live in that sane world. I think we are all going to die.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 422.8,
+       "end": 441.8,
+       "quoteStart": 423.1,
+       "transcript": "If we were on a sane planet, what the sane planet does at this point is shut it all down and work on human intelligence enhancement. I don’t think we’re going to live in that sane world. I think we are all going to die. But having heard that people are more open to this outside of California,"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stuart Russell",
+   "role": "Computer science professor, UC Berkeley",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "WCqoHlgvh7E",
+     "title": "Squawk Pod: Treasury Sec. Bessent, AI control, & the White House press pool - 09/09/26 | Audio Only",
+     "channel": "CNBC Television",
+     "published": "2026-09-21",
+     "quotes": [
+      {
+       "id": "aq0179",
+       "text": "Right now [AI companies are] saying one in 10 chance of human extinction. Would you accept that? This is playing Russian roulette. Would you want someone to come into your house and put a gun to the head of your kids and say, \"Let's play Russian roulette\"?",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 1466.4,
+       "end": 1483.6,
+       "quoteStart": 1466.7,
+       "transcript": "understand how it works. Right now they're saying one in 10 chance of human extinction. Would you accept that? This is playing Russian roulette. Would you want someone to come into your house and put a gun to the head of your kids and say, \"Let's play Russian roulette.\""
+      }
+     ]
+    },
+    {
+     "id": "PIQVZ5T517M",
+     "title": "Championing the bill to prohibit superintelligent AI | ControlAI |  London, 7 September 2026",
+     "channel": "ControlAI",
+     "published": "2026-09-14",
+     "quotes": [
+      {
+       "id": "aq0197",
+       "text": "[...] catastrophe in which humanity loses control irreversibly and we have no say over whether we continue to exist. The third option, that things magically go well, is not realistic. We cannot retain power forever over intrinsically unsafe systems far more powerful than ourselves.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 895.4,
+       "end": 919.2,
+       "quoteStart": 895.7,
+       "transcript": "catastrophe in which humanity loses control irreversibly and we have no say over whether we continue to exist. The third option that things magically go well is not realistic. We cannot retain power forever over intrinsically unsafe systems far more powerful than ourselves."
+      }
+     ]
+    },
+    {
+     "id": "P7Y-fynYsgE",
+     "title": "An AI Expert Warning: 6 People Are (Quietly) Deciding Humanity’s Future!",
+     "channel": "The Diary Of A CEO",
+     "published": "2025-12-04",
+     "quotes": [
+      {
+       "id": "aq0423",
+       "text": "So what are they [the AI company CEOs] doing? They are playing Russian roulette with every human being on Earth, without our permission. They're coming into our houses, putting a gun to the head of our children, pulling the trigger.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 1540.3,
+       "end": 1556.5,
+       "quoteStart": 1540.6,
+       "transcript": "So what are they doing? They are playing Russian roulette with every human being on Earth. without our permission. They're coming into our houses, putting a gun to the head of our children, pulling the trigger, and saying, \"Well,"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Max Tegmark",
+   "role": "MIT physicist; President, Future of Life Institute",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "dvu5uTmvIPw",
+     "title": "How to Stop the Coming AI Disaster",
+     "channel": "Future of Life Institute",
+     "published": "2026-04-10",
+     "quotes": [
+      {
+       "id": "c0482",
+       "text": "If OpenAI or DeepMind or Anthropic or xAI figures out how to build superintelligent machines next year, we can just release them with no approvals of anything. We don't have any regulatory agency overseeing artificial intelligence. And this, I think, is probably our biggest existential threat.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 348.5,
+       "end": 367.3,
+       "quoteStart": 348.8,
+       "transcript": "machines. If OpenAI or DeepMind or Anthropic or XAI figures out how to build super intelligent machines next year, we can just release them with no approvals of anything. We don't have any regulatory agency overseeing artificial intelligence. And this, I think, is probably our biggest [music] existential threat."
+      }
+     ]
+    },
+    {
+     "id": "S8G0ktS_TnM",
+     "title": "AI SAFETY PANEL   Elon Musk, Max Tegmark, Greg Brockman, Benjamin Netanyahu",
+     "channel": "Truth Blaster",
+     "published": "2023-11-21",
+     "quotes": [
+      {
+       "id": "aq0216",
+       "text": "We've done this experiment before when a new species showed up on the planet that was smarter than all the other ones, and what happened was the Neanderthals went extinct. If we just very passively go into this, I think it's very likely humans will go extinct also.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 649.2,
+       "end": 666.0,
+       "quoteStart": 649.5,
+       "transcript": "which I think is just going to we've done this experiment before when a new species showed up on the planet that was smarter than all the other ones and uh what happened was the Neanderthals went extinct if we just very passively go into this I think it's very likely humans will go extinct also I I think"
+      }
+     ]
+    },
+    {
+     "id": "ewvpaXOQJoU",
+     "title": "Max Tegmark interview: Six months to save humanity from AI? | DW Business Special",
+     "channel": "DW News",
+     "published": "2023-04-14",
+     "quotes": [
+      {
+       "id": "c0696",
+       "text": "If we do an out-of-control race, we're all going to lose. It doesn't matter to Germany whether the AI that we lose control over, that drives humanity extinct, is American or German or Chinese. It really doesn't matter. What matters is that nobody does it.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 934.0,
+       "end": 955.1,
+       "quoteStart": 934.3,
+       "transcript": "if we do an out of control race we're all going to lose it doesn't matter to Germany whether the AI that we lose control over that drives Humanity extinct is American or German or Chinese it really doesn't matter what matters is that Nobody Does it and that we can use"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Yoshua Bengio",
+   "role": "Turing Award winner; founder, LawZero",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "Zdv3yU1i_R8",
+     "title": "AI can lie, hack and blackmail: Yoshua Bengio on how to tame the \"baby tiger\" of tech",
+     "channel": "World Economic Forum",
+     "published": "2026-03-26",
+     "quotes": [
+      {
+       "id": "c0536",
+       "text": "10% may sound small, but 10% of catastrophic outcomes is not acceptable, right? The end of democracy or the end of humanity at 10% gamble? No, we can't accept that.",
+       "prompt": "When asked whether people still tell him things will be fine",
+       "stance": "concerned",
+       "start": 1493.9,
+       "end": 1550.8,
+       "quoteStart": 1536.6,
+       "transcript": "What do your peers say to you? Are there people who come to you and say, you're sure you're overstating it, you know, because I I have interviewed lots of people about AI and some would say, you know, they're a catastrophist and actually the benefits will AI will give us so much benefit that by the time this thing happens, we'll be so much cleverer and everything will be so much better. Do you do you still have people say that to you or is that now out of fashion? Are you Do you think most people agree with you or you're constantly trying to fight your battles? So, there there was a poll recently showing that 40% of the machine learning researchers think that there's a 10% probability that we'll have catastrophic outcomes. Now, 10% may sound like small, but you know, 10% of catastrophic outcomes is not acceptable, right? The the the end of democracy or the end of humanity at 10% gamble? No, we we can't accept that."
+      }
+     ]
+    },
+    {
+     "id": "luJxOyryJ0o",
+     "title": "NUS120 Distinguished Speaker Series | Professor Yoshua Bengio",
+     "channel": "NUScast",
+     "published": "2025-04-25",
+     "quotes": [
+      {
+       "id": "c0565",
+       "text": "Today I'm going to focus on what is, by general agreement, the highest severity risk. In other words, if this risk happens, I think there's no worse possible future, which is human extinction. So it's the risk of what people call loss of human control.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 1281.3,
+       "end": 1312.9,
+       "quoteStart": 1281.6,
+       "transcript": "AIS. But today I'm going to focus on what is um by general agreement the highest severity risk. In other words, if this risk uh happens, um you know, I think there's no worse possible future, which is human extinction. So, it's the risk of what people call loss of human control or loss of control."
+      }
+     ]
+    },
+    {
+     "id": "HyGICrmQ8-Q",
+     "title": "IAENG Distinguished Founders Speech | Towards Safe and Responsible AI | Professor Yoshua Bengio",
+     "channel": "IAENG - International Association of Engineers",
+     "published": "2023-10-09",
+     "quotes": [
+      {
+       "id": "c0629",
+       "text": "Let's go to the next level of danger, which is superhuman AI that are not just dangerous for democracy but can act in ways that can really destabilize our society in general and potentially lead to the disempowerment of humanity and potentially the extinction of humanity.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 1409.9,
+       "end": 1434.9,
+       "quoteStart": 1410.2,
+       "transcript": "could now let's go to the the next level of danger which is um um superhuman AI that are not just dangerous for democracy but can uh act in ways that can really destabilize our society in general and potentially uh lead to the disempowerment of humanity and potentially the extinction of humanity"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Daniel Kokotajlo",
+   "role": "Executive Director, AI Futures Project; lead author, AI 2027",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "wkPsbwzyOa8",
+     "title": "Should GOVERNMENTS or MARKETS control AI? | Dean Ball x Daniel Kokotajlo Anti-Debate",
+     "channel": "Win-Win with Liv Boeree",
+     "published": "2026-04-01",
+     "quotes": [
+      {
+       "id": "aq0050",
+       "text": "So this is the sort of loss of control scenario. This is the existential risk scenario that lots of people have probably talked about, where eventually it could even lead to human extinction. So, those are two big problems. I think we're basically not on track to solve either of them.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 704.4,
+       "end": 722.1,
+       "quoteStart": 704.7,
+       "transcript": "economy, etc. Um so this is the sort of loss of control scenario. This is the existential risk scenario that lots of people have probably talked about where eventually it could even lead to human extinction. Um yeah, so those are two big problems. I think we're basically not on track to solve either of them. Uh"
+      }
+     ]
+    },
+    {
+     "id": "Is1FBYtnis0",
+     "title": "AI 2027: What If Superhuman AI Is Right Around the Corner?",
+     "channel": "The Next Big Idea Podcast",
+     "published": "2025-05-01",
+     "quotes": [
+      {
+       "id": "aq0258",
+       "text": "If you end up with misaligned AIs, how misaligned would they be? One plausible answer is they wouldn't care about humans at all. In which case, they very easily could end up deciding to just kill all the humans.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 3844.9,
+       "end": 3868.5,
+       "quoteStart": 3845.2,
+       "transcript": "of like if you end up with misaligned AIs how misaligned would they be? One plausible answer is they wouldn't care about humans at all. In which case, they very easily could end up deciding to just kill all the humans for similar reasons to how humans will like kill all the rabbits in a field that they're about to pave over and turn into a parking lot. Or how humans will just"
+      },
+      {
+       "id": "aq0259",
+       "text": "I usually say 70%. [...] It seems more likely than not that things are going to go horribly wrong in some of the ways depicted in AI 2027.",
+       "prompt": "When asked for his p(doom)",
+       "stance": "concerned",
+       "start": 4538.0,
+       "end": 4568.5,
+       "quoteStart": 4551.1,
+       "transcript": "a gamecher, right? Where would you put your your your PDoom right now? your probability of the race case horrible ending uh and and maybe it's different for other members of your team, but where would you place that? And the probability of It seems to me like I I usually say 70%. And this is not a very like this is not a very precise answer. Basically, I'm saying it seems more likely than not that things are going to go horribly wrong in uh some of the ways depicted in AI 2027 for the reasons"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jaan Tallinn",
+   "role": "Co-founder, Skype & Future of Life Institute",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "TMKamTRpzO4",
+     "title": "Jaan Tallinn Keynote: 2024 Vienna Conference on Autonomous Weapons",
+     "channel": "Future of Life Institute",
+     "published": "2024-04-29",
+     "quotes": [
+      {
+       "id": "c0668",
+       "text": "This particular arms race may be the most consequential for humanity, because the incentives to enter the race are high and yet the risks are even higher: the potential extinction of the species Homo sapiens, literally everyone in this room and everyone you know dying.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 618.9,
+       "end": 648.8,
+       "quoteStart": 619.2,
+       "transcript": "gp4 now this particular arms race may be the most consequential for Humanity because the incentives to enter the race are high and it yet the risks are even higher the potential of extinction of the species Homo sapiens literally everyone in this room and everyone you know dying yet when I look at the autonomous"
+      }
+     ]
+    },
+    {
+     "id": "vsdTuDBGkAw",
+     "title": "Jaan Tallinn argues that the extinction risk from AI is not just possible, but imminent (3/8)",
+     "channel": "OxfordUnion",
+     "published": "2023-11-27",
+     "quotes": [
+      {
+       "id": "c0655",
+       "text": "Extinction risk from AI is not just possible but imminent now, and we urgently need to change our trajectory. I'm going to show that there are fundamental reasons why unaligned godlike AI will not leave any survivors.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 147.6,
+       "end": 176.9,
+       "quoteStart": 147.9,
+       "transcript": "Extinction risk from like AI is not just possible but imminent now and we urgently urgently need to change our trajectory I'm going to show that there are fundamental reasons why unallied Godlike AI will not leave any survivors that they're now close to such"
+      }
+     ]
+    },
+    {
+     "id": "WurcoWMzl-0",
+     "title": "What we owe the future - William MacAskill, Jaan Tallinn, Hannah Ritchie & Prof. Hannah Fry",
+     "channel": "CogX",
+     "published": "2023-09-21",
+     "quotes": [
+      {
+       "id": "aq0229",
+       "text": "If something happens today, what is the probability of good outcome? I think it's almost zero. It's almost certain that something that is non-human on this planet and is smarter than humans, it's just not going to leave the planet livable for biologicals like us.",
+       "prompt": "When asked for his p(doom)",
+       "stance": "concerned",
+       "start": 1790.2,
+       "end": 1838.7,
+       "quoteStart": 1821.2,
+       "transcript": "what kind of probabilities do you put on this as as a version of us yes this is super hard all circles it's known as what's your b doom probability of Doom uh like it's very hard to answer that like because to put two reasons like one is that I'm actively trying to lower the probability of Doom so it's like in some ways I'm going to have to assume that I'm not doing anything about it or something which I'm not assuming and the other thing is like the future is like very uncertain so like I can kind of answer like okay if something happens today what is the probability of good outcome and I think it's like almost zero like it's almost certain that like something that is uh non-human on this planet and is smarter than humans it's just not going to leave the planet livable for Biologicals like us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Anthony Aguirre",
+   "role": "Physicist; Executive Director, Future of Life Institute",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "_tyJRuLZJ7o",
+     "title": "AI Has Already Asked Why Humans Still Exist | Anthony Aguirre",
+     "channel": "This Is The World",
+     "published": "2026-05-24",
+     "quotes": [
+      {
+       "id": "aq0335",
+       "text": "We should not be building human replacements. We should not be building uncontrollable AI systems. We should not be racing towards superintelligent systems that we're not going to be able to control and that will replace humans and then humanity. This is a crazy thing to be doing.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 2520.3,
+       "end": 2538.2,
+       "quoteStart": 2520.6,
+       "transcript": "this is a bad path that we're on. Like, we we we should not be building human replacements. We should not be building uncontrollable AI systems. We should not be racing towards superintelligent systems that we're not going to be able to control and that will replace humans and then humanity. This is a crazy thing to be doing. And um it's it's kind of"
+      }
+     ]
+    },
+    {
+     "id": "0pp1P-bgjaQ",
+     "title": "Physicist: Physics Proves AI Is Inherently Evil!",
+     "channel": "This Is The World",
+     "published": "2026-02-15",
+     "quotes": [
+      {
+       "id": "aq0031",
+       "text": "If we go down the road we're going down now, in the next, say, up to five years, maybe 10 years at most, we're going to build digital superintelligence that we are going to lose control of and probably lose control to. We don't have to do that.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 1196.8,
+       "end": 1215.5,
+       "quoteStart": 1197.1,
+       "transcript": "that's what I think is is in store. If we go down the road we're going down now, in the next say up to five years, maybe 10 years at most, we're going to build digital super intelligence that we are going to lose control of and probably lose control to we don't have to do that. Um, so I think a lot of"
+      }
+     ]
+    },
+    {
+     "id": "HdUrdU3-Sbk",
+     "title": "Anthony Aguirre: The AI Arms Race No One Knows How to Stop | DSH #1697",
+     "channel": "Digital Social Hour Podcast by Sean Kelly",
+     "published": "2025-12-20",
+     "quotes": [
+      {
+       "id": "aq0002",
+       "text": "I prefer not to think of it as p(doom) but p(disempowerment). What is the probability, if we keep going down the road of building more and more powerful general autonomous intelligences, that humanity is basically going to stay in charge of the Earth? That probability seems to be quite low.",
+       "prompt": "When asked whether the end of humanity is coming soon",
+       "stance": "concerned",
+       "start": 439.1,
+       "end": 499.3,
+       "quoteStart": 479.4,
+       "transcript": ">> You've also calculated end of universe scenarios anywhere from 5 to 50%. Why is the range so big? >> Well um it depends what you mean. So, so I'm a cosmologist, so I think of like the literal end of the universe when you say end of the universe. Um, >> and that we really don't know. So, this is going a little bit far field. Um, but has to do with, you know, is the dark energy stable in time or does it decay in time and all kinds of esoteric scientific questions. Um, there's a shorter term question of is the end of humanity coming soon, right? What is P Doom? Um, or something like that. And, you know, I think that is quite difficult to predict. Um, and I think the I prefer not to think of it as sort of P doom but P disempowerment. You know, what is the probability if we keep going down the road of building more and more powerful general autonomous intelligences that humanity is basically going to stay in charge of the Earth? That probability seems to be quite low."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Holly Elmore",
+   "role": "Executive Director, PauseAI US",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "RaBQfgQY6JU",
+     "title": "Holly Elmore | The Deep Worldview and Theory of Change Behind PauseAI, from a Founder",
+     "channel": "Kavli Center for Ethics, Science, and the Public",
+     "published": "2026-01-25",
+     "quotes": [
+      {
+       "id": "aq0318",
+       "text": "With capabilities high enough, one day the accidents could one-shot. So the scale of the danger really could cripple civilization or cause extinction, and the possibility of this alone is reason enough to pursue pausing frontier development.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 620.1,
+       "end": 640.9,
+       "quoteStart": 620.4,
+       "transcript": "future. So and then of course, with capabilities high enough, one day the accidents could one-shot. So the scale of the danger really could cripple civilization or cause extinction, and the possibility of this alone is reason enough to pursue pausing frontier development. So, this"
+      },
+      {
+       "id": "aq0319",
+       "text": "[P(doom)] does not have to be that high to justify not [...] rolling the dice for extinction. Just don't roll them. 5% chance of extinction is extremely high. It's really intolerably high.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 651.7,
+       "end": 671.3,
+       "quoteStart": 652.0,
+       "transcript": "everybody had, like, P doom in the 90s. And, like, you don't it does not have to be that high to, like, justify not taking, like, rolling the dice for extinction. Like, just don't don't roll them, you know? 5% chance of extinction is extremely high. It's really intolerably high. And also,"
+      }
+     ]
+    },
+    {
+     "id": "xUP3GywD0yM",
+     "title": "SB 1047 AI Regulation Debate: Holly Elmore vs. Greg Tanaka",
+     "channel": "Doom Debates",
+     "published": "2024-08-26",
+     "quotes": [
+      {
+       "id": "aq0078",
+       "text": "The potential for danger is so great that it is necessary to look ahead and look at the technology, which I think is the source of the new risk. It's just the incredible amount of power that intelligence exceeding human intelligence is going to bring: the ability to change the world in any direction is going to be immense, and that's scary. [...] I don't think we'll necessarily have another shot if there is a failure at that level of power. It might be that society is irreparably damaged. It could mean human extinction, and so we really have no choice but to regulate this.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 2820.7,
+       "end": 2867.5,
+       "quoteStart": 2821.0,
+       "transcript": "that this the potential for danger is so great that it is necessary to look ahead and look at the technology which I think is the source of the new risk it's just the incredible amount of power that intelligence exceeding human intelligence is going to bring the ability to change the world in any direction is going to be immense and that's scary and that's something that I think we have no choice but to try to predict and prevent and develop slowly and carefully because I not I don't think we'll necessarily have another shot if there is a failure at that level of power it might be that Society is irreparably damaged it could mean human extinction uh and so we really have no choice but to regulate this"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roman Yampolskiy",
+   "role": "AI safety researcher, University of Louisville",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "t-GP3mr4s80",
+     "title": "I Wanted AI Safety to Work. It Can't.",
+     "channel": "Curt Jaimungal",
+     "published": "2026-06-04",
+     "quotes": [
+      {
+       "id": "aq0102",
+       "text": "The more I did research in each one of those domains, the more I realized they are not solvable problems. [...] You cannot indefinitely control superintelligence. So if you ask me how would AI take over the world or kill everyone, the honest answer is I have no idea, because I cannot predict what a superintelligent mind would do.",
+       "prompt": "When asked when he realized AI was dangerous",
+       "stance": "concerned",
+       "start": 0,
+       "end": 49.9,
+       "quoteStart": 26.1,
+       "transcript": "Was there some moment for you that you realized that AI was dangerous? What was your Hinton moment? >> So, it was very gradual. It wasn't like a specific moment. I wanted to work on AI safety. I really wanted to bring beneficial superintelligence to the world, and I wanted to make sure it's done right, and we need to address those problems. We need to explain how the black box works. We need to predict their behaviors, test them properly. But, the more I did research in each one of those domains, the more I realized they are not solvable problems. And so, gradually I realized all those things are just a pipe dream. You cannot indefinitely control superintelligence. So, if you ask me how would AI take over the world or kill everyone, the honest answer is I have no idea because I cannot predict what a superintelligent mind would do."
+      }
+     ]
+    },
+    {
+     "id": "e6TpE8-Ucuc",
+     "title": "If You Have An AI Arms Race, The Winner Is AI | Roman Yampolskiy & Amjad Masad on Counterpoints",
+     "channel": "Al Arabiya English",
+     "published": "2025-04-21",
+     "quotes": [
+      {
+       "id": "aq0257",
+       "text": "I don't think there is a technical solution to indefinitely control superintelligence systems of any capability. We may be good at controlling GPT-5, maybe six, but at some point in the future this process doesn't stop. They become more capable. We will make a fatal mistake.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 1031.5,
+       "end": 1053.7,
+       "quoteStart": 1031.8,
+       "transcript": "pretty sure you're right and we will create those systems and I don't think there is a technical solution to indefinitely control super intelligence systems of any capability. We may be good at controlling GPT5 maybe six but at some point in the future this process doesn't stop. They become more capable. We will make a fatal mistake. So"
+      }
+     ]
+    },
+    {
+     "id": "a3Z3Sc4Hrdg",
+     "title": "AI Doom Debate with Roman Yampolskiy: 50% vs. 99.999% P(Doom) — For Humanity Crosspost",
+     "channel": "Doom Debates",
+     "published": "2024-09-06",
+     "quotes": [
+      {
+       "id": "c0686",
+       "text": "I don't think it's actually possible to indefinitely control superintelligent machines. I think it's a very arrogant position to suggest it's possible, not at an instant in time, not for a specific model, but forever, no matter how much self-improvement, no matter how many new discoveries we have.",
+       "prompt": "Is it possible to control superintelligence, or are we dead when it arrives?",
+       "stance": "concerned",
+       "start": 551.2,
+       "end": 626.0,
+       "quoteStart": 599.4,
+       "transcript": "probability I think what you're getting at is is the difference between my view and your view is it's a matter of whether the two lines are going to cross where one line is capabilities development and one line is principles of safety in my mind I think if we slow down capabilities enough and if we speed up safety enough if we have like a Manhattan project to properly do safety then I think eventually at some point the lines cross right like if AI was going to take a thousand years and we actually cared about getting our best scientists to work on safety I'm pretty optimistic that the lines might cross maybe it's like a coin flip 50/50 at that point whereas it seems like Roman if I'm understanding you correctly I think that you think that the AI safety problem is just fundamentally unsolvable so AI capabilities can just take as long as they want but when they come come along then we're dead is that basically your position well it's an another feature whatever it's actually solvable or not you you got to try it I don't think it's actually possible to indefinitely control super intelligent machines I think it's a very arrogant position to suggest it's possible not at an instance in time not for a specific model but forever no matter how much self-improvement no matter how many new discoveries we have you'll never have one slip one bug in your system that's"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Andrew Critch",
+   "role": "AI safety researcher; CEO, Encultured AI",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "opIvVzJF8t0",
+     "title": "Andrew Critch vs. Liron Shapira: Will AI Extinction Be Fast Or Slow?",
+     "channel": "Doom Debates",
+     "published": "2024-11-16",
+     "quotes": [
+      {
+       "id": "aq0438",
+       "text": "I expect probably a 50% chance that that whole process [of AI competing with humans], that economic competition process, will lead to our extinction, probably by 2040 and very likely by 2050, with some humans starting to die in the 2030s.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 1858.5,
+       "end": 1877.5,
+       "quoteStart": 1858.8,
+       "transcript": "behave I expect probably a 50% chance that that whole process that economic competition process will lead to our Extinction you know probably by 2040 and and most you very likely by 2050 uh with some humans starting to die in the 2030s"
+      },
+      {
+       "id": "aq0439",
+       "text": "If humanity never passes internationally binding broad sweeping regulation to prevent recursively self-improving autonomous system development, then humanity has an 85% chance of extinction.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 2230.5,
+       "end": 2248.4,
+       "quoteStart": 2230.8,
+       "transcript": "forecast so if Humanity never passes you know internationally bonding broad sweeping regulation to prevent recursively self-improving autonomous system development uh then Humanity has you know an 85% chance of of Extinction"
+      },
+      {
+       "id": "c0507",
+       "text": "I think what we really need to survive is to maintain human control, because human welfare can just be a placating step towards human extinction.",
+       "prompt": "Host asked whether countries could simply guarantee a minimal level of human welfare",
+       "stance": "concerned",
+       "start": 8119.6,
+       "end": 8144.5,
+       "quoteStart": 8129.3,
+       "transcript": "going the other way isn't it a shelling Point could just say countries should have a minimal level of human welfare well there's human welfare and then there's human control um I think what we really need to survive is to maintain human control because human welfare can just be a plating step towards human extinction just like ah make everybody feel good for now and then we don't need them all"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "David Krueger",
+   "role": "AI safety researcher & professor",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "wjBfS3AEk2c",
+     "title": "LIVE: The Existential Threat of AI and the Need for International Cooperation",
+     "channel": "Senator Bernie Sanders",
+     "published": "2026-04-30",
+     "quotes": [
+      {
+       "id": "aq0302",
+       "text": "Even if you think this is a 10% chance of extinction in the next 10 years, that's still crazy. That's insane. That is like nothing else we have encountered before. We absolutely need to stop it.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 3679.9,
+       "end": 3694.1,
+       "quoteStart": 3680.2,
+       "transcript": "sense thing. Like, you know, even if you think this is a 10% chance of extinction in the next 10 years, that's still crazy. That's insane. That is like nothing else we have encountered before. We absolutely need to stop it."
+      }
+     ]
+    },
+    {
+     "id": "bDMqo7BpNbk",
+     "title": "David Krueger—Coordination, AI Alignment, Academia",
+     "channel": "The Inside View",
+     "published": "2023-01-07",
+     "quotes": [
+      {
+       "id": "aq0446",
+       "text": "From the point of view of existential safety, when we're talking about potentially wiping out all of humanity, it seems like the bar should be really high in terms of the amount of confidence you would like us to have before we turn on a system that we have some reason to believe could destroy humanity.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 3074.9,
+       "end": 3093.0,
+       "quoteStart": 3075.2,
+       "transcript": "dangerous.\" From the point of view of existential safety, when we're talking about potentially wiping out all of humanity, it seems like the bar should be really high in terms of the amount of confidence you would like us to have before we turn on a system that we have some reason to believe could destroy humanity."
+      },
+      {
+       "id": "aq0447",
+       "text": "I don't think alignment is a problem that can be solved. [...] To have it be existentially safe, the bar seems really, really high and I don't think we're going to get there.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 5262.7,
+       "end": 5268.3,
+       "quoteStart": 5263.0,
+       "transcript": "about the technical approaches. I don't think alignment is a problem that can be solved. I think we can do better and better. But to have it be existentially safe, the bar seems really, really high and I don't think we're going to get there."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Louis Berman",
+   "role": "Tech CTO & AI x-risk activist",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "lTLtxhYI3p0",
+     "title": "Tech CTO Has 99.999% P(Doom) — “This is my bugout house” — Louis Berman, AI X-Risk Activist",
+     "channel": "Doom Debates",
+     "published": "2025-08-28",
+     "quotes": [
+      {
+       "id": "aq0412",
+       "text": "As far as I'm concerned, the slightest chance of killing every single person on this planet, plus all the value of future generations, billions, trillions of humans that haven't even been conceived. All that's enough for me. It's enough.",
+       "prompt": "When asked for his p(doom)",
+       "stance": "concerned",
+       "start": 1117.5,
+       "end": 1166.1,
+       "quoteStart": 1145.9,
+       "transcript": ">> and when you look at the AI doom argument then ready for the big question [Music] >> so my p doom previously would have been p 100 I mean not even the littlest littlest littlestlest niggle but I decided that it's the wrong way to say my P is greater P greater than zero. That's the best way way to put it. And so as far as I'm concerned, the slightest chance of killing every single person on this planet plus all the value of future generations, billions, trillions of humans that haven't even been conceived. All that's enough for me. It's enough."
+      },
+      {
+       "id": "aq0413",
+       "text": "p(doom) in less than five years, I think, is easily P50.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 1214.3,
+       "end": 1224.1,
+       "quoteStart": 1214.6,
+       "transcript": "you know, P doom in less than five years, I I think is easily P50."
+      },
+      {
+       "id": "c0500",
+       "text": "If I'm right on that, I tend to believe that ASI happens and then it finds its own power and then kills us.",
+       "prompt": "Host asked about the timeframe and basis of his near-100% p(doom)",
+       "stance": "concerned",
+       "start": 1294.3,
+       "end": 1362.6,
+       "quoteStart": 1345.3,
+       "transcript": "So when you say your pdoom is approximately 100 let's say um is the time frame for that like a billion years or no the time frame for that is uh just like Roman somewhere around 20 or 30 years maybe 50 years I believe AGI to ASI that that's artificial general intelligence which is a bad term because I I always like to say uh uh smart as us AI andor smarter than than us AI and then smarter than everyone AI. So ASI is smarter than everyone AI. This all starts and ends with my belief that AGI smarter than human AI is achievable and will be achieved in some small number of years. Right? So if I'm wrong on that then the entire house cards falls away. But if I'm right on that, I I tend to believe that ASI happens and then then it finds its own power and then kills us. So to not have"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Daniel Filan",
+   "role": "AI safety researcher; host, AXRP",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "6dmc_773H2M",
+     "title": "Daniel Filan–AXRP, LLMs, Interpretability",
+     "channel": "The Inside View",
+     "published": "2023-07-09",
+     "quotes": [
+      {
+       "id": "aq0284",
+       "text": "I'm kind of worried that AI is gonna get out of control, take over Earth, kill everyone, and I'm not that keen on paying for products that are part of this movement towards homicidal AGI.",
+       "prompt": "Explaining why he doesn't use ChatGPT ('LLM veganism')",
+       "stance": "concerned",
+       "start": 146.5,
+       "end": 188.0,
+       "quoteStart": 165.9,
+       "transcript": "fact about two is that you are large language models vegan that's right yeah what does llm vegan mean and why you're a vegan um yeah llm veganism I like don't use uh GPD like chat GPD or gp4 stuff it's not like a super thought out stance to be honest but like the rough instinct is I don't know I'm kind of worried that like AI is gonna you know get out of control take over earth kill everyone and I'm not that Keen on like paying for products that are part of this you know movement towards homicidal AGI so"
+      },
+      {
+       "id": "aq0285",
+       "text": "If I try and think of stories for why AI kills everyone, I think somebody makes an AI and then they don't know that it's going to kill everyone, and then it does. That's my mainline story for how it happens.",
+       "prompt": "When asked why he is excited about mechanistic interpretability",
+       "stance": "concerned",
+       "start": 1731.2,
+       "end": 1785.1,
+       "quoteStart": 1765.3,
+       "transcript": "so and yeah uh I think you're also like quite excited about interpretability or like mechanism into reality yeah yeah can you just like quickly like Define them Define oh okay let's just quickly like a sentence or two yeah mechanism interpretability is understanding the internals of neural networks especially with reference to the mechanisms they Implement like what kinds of computations are they doing inside the net that's what mechanistic interpretability or Mech interpret for short is and um yeah why are you excited about it um well if I try and think of stories for why AI kills everyone I think somebody makes an AI and then they don't know that it's going to kill everyone and then it does like that's I think that's my Mainline story for how it happens so if we had a better sense of like whether AI was going to kill everyone then maybe we wouldn't build scary Ai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "David Duvenaud",
+   "role": "Computer science professor, University of Toronto",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "mb9w7lFIHRM",
+     "title": "Top AI Professor Has 85% P(Doom) — David Duvenaud, Fmr. Anthropic Safety Team Lead",
+     "channel": "Doom Debates",
+     "published": "2025-04-18",
+     "quotes": [
+      {
+       "id": "aq0396",
+       "text": "85%. However, [...] a lot of this p(doom) isn't necessarily just about AI. It's more of like the future will not need us, probably, in one way or another. [...] You have to either, at the very best, adapt into something unrecognizable to yourself or just become extinct.",
+       "prompt": "When asked for his p(doom)",
+       "stance": "concerned",
+       "start": 3242.1,
+       "end": 3286.8,
+       "quoteStart": 3259.9,
+       "transcript": "good outcome. Which brings me to the biggest question that everybody wants to know. Are you ready for this? Yep. [Music] Professor David Duveno, what is your Poom? So, I'd say something around 85%. However, wow, it's pretty tough because a lot of this PDoom isn't necessarily just about AI. It's more of like the future will not need us probably in one way or another. And this is the same position that sort of every animal has ever been in like through prehistory is like you have to either at the very best adapt into something unrecognizable to yourself or just become extinct. Um there might be some"
+      },
+      {
+       "id": "aq0397",
+       "text": "Yes, I did sign that statement. In fact, I was involved in getting some of the early signatories.",
+       "prompt": "When asked if he would sign the statement that mitigating the risk of extinction from AI should be a global priority",
+       "stance": "concerned",
+       "start": 3955.6,
+       "end": 3979.1,
+       "quoteStart": 3969.3,
+       "transcript": "So, nice. Okay. So, your total P doom is 85%. Would you sign the statement on AI risk saying mitigating the risk of extinction from AI should be a global priority alongside other societal scale risks such as pandemics and nuclear war? Yes, I did sign that statement. In fact, I was involved in getting some of the early signitories. Um, so I'm absolutely"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gabe Alfour",
+   "role": "Co-founder & CTO, Conjecture",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "Dt1ySXYTGuA",
+     "title": "Manhattan Project for AI Safety",
+     "channel": "Machine Learning Street Talk",
+     "published": "2025-03-27",
+     "quotes": [
+      {
+       "id": "aq0323",
+       "text": "I think one [outcome] is extinction risks. This is the one that Connor and I expect is like the main line on our current course of action.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 1801.3,
+       "end": 1811.7,
+       "quoteStart": 1801.6,
+       "transcript": "expect. I think one is extinction risks. Uh this is the one that Connor and I expect is like the main line on our current course of action. Of course we"
+      }
+     ]
+    },
+    {
+     "id": "-MkGsHg_EHE",
+     "title": "Why we aren't getting any better at AI alignment",
+     "channel": "Dr Waku",
+     "published": "2025-03-10",
+     "quotes": [
+      {
+       "id": "aq0138",
+       "text": "Mine is quite focused on the hard stance. I think alignment is just genuinely hard, predictably so, and as a result, on the current course of action, we're like geared toward extinction.",
+       "prompt": "When asked which stance on AI extinction risk he holds",
+       "stance": "concerned",
+       "start": 725.2,
+       "end": 747.9,
+       "quoteStart": 732.6,
+       "transcript": "so you subscribe to the third stance I take it yep indeed uh While most people have opinions that are a bit more distributed uh mine is quite focused on the hard stance I think alignment is just genuinely hard predictably so uh and as a result on the current course of action we're like geared toward Extinction so it seems to me like there"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tsvi Benson-Tilsen",
+   "role": "Former MIRI researcher",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "fBdbu58QX40",
+     "title": "Former MIRI Researcher Solving AI Alignment by Engineering Smarter Human Babies: Tsvi Benson-Tilsen",
+     "channel": "Doom Debates",
+     "published": "2025-10-25",
+     "quotes": [
+      {
+       "id": "aq0272",
+       "text": "Currently we are, according to me, nowhere near solving AGI alignment. In other words, we're nowhere near being able to design or create a mind that is genuinely smarter than humans or humanity, but also doesn't immediately kill everyone. And then if we create AGI without having solved that technical challenge, I think there's a very high chance that everyone dies. So certainly greater than 90%.",
+       "prompt": "When asked for his p(doom)",
+       "stance": "concerned",
+       "start": 124.6,
+       "end": 176.6,
+       "quoteStart": 145.8,
+       "transcript": ">> Benson Tilson, what's your PDM? Um I don't like giving sort of integrated answers to like if if the question is what's the probability that everyone dies. It sort of combines like a ton of like very heterogeneous complex processes. So summarizing what probability doesn't seem great to me but I'll give a few like partial answers. So first of all currently we are according to me nowhere near solving AGI alignment. In other words, we're nowhere near being able to design or create a mind that is genuinely smarter than humans or humanity, but also doesn't like immediately kill everyone. And then if we create AGI without having solved that technical challenge, I think there's a very high chance that everyone dies. So certainly greater than 90%."
+      },
+      {
+       "id": "aq0273",
+       "text": "5% is way too much. AGI is going to kill everyone, all of humanity, forever. The entire future of the promise of humanity, human love and suffering and strife and growth and creativity, all of that's going to just end stupidly for no good reason because of AGI. That should not happen. [...] Stop AGI.",
+       "prompt": "Responding to Liron's point about the missing mood on AI doom",
+       "stance": "concerned",
+       "start": 1224.6,
+       "end": 1315.7,
+       "quoteStart": 1288.4,
+       "transcript": "social stigma however we can. The whole show's purpose, Doom debates, is I mean it's twofold. One is to raise the quality of discourse, but the other one is to raise awareness of imminent doom. And a lot of that is just pure moving the Overton window, filling in the missing mood. So, right now, like you listen to all these other podcasts and they occasionally bring up Doom, but a lot of times they'll just like talk about other topics and just forget about Doom for a second. You know, they they just won't. Um it's it's like I mean, it's a don't look up situation. You know, the movie Don't Look Up, where the asteroid's coming. And then it's like, okay, now let's move on to the segment where we talk about celebrity gossip. It's like, wait a minute, we all as a species have like a few months to live. Why are you covering celebrity gossip right now on this show? That's what a lot of the conversation feels like. And like I just want to make sure that we're getting to the obvious asteroid part. >> So I if I'm following you or at least a version of what you're saying I very strongly wholeheartedly agree with and I and I I do appreciate like the work that you're doing. Um yeah, like like you should look up AGI is going to kill everyone with okay 5% 50% whatever 90% probability. 5% is way too much. AGI is going to kill everyone all of humanity forever. The entire future of the promise of humanity, human love and suffering and strife and growth and creativity. All of that's going to just end stupidly for no good reason because of AGI. That should not happen. You don't want your kids to get killed. I don't want my future kids to get killed. You don't want your loved ones to get killed. Stop AGI. But I'm being more"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Carl Feynman",
+   "role": "AI engineer; son of Richard Feynman",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "MmHy2NmbTPQ",
+     "title": "Carl Feynman, AI Engineer & Son of Richard Feynman, Says Building AGI Likely Means Human EXTINCTION!",
+     "channel": "Doom Debates",
+     "published": "2025-07-04",
+     "quotes": [
+      {
+       "id": "aq0232",
+       "text": "It sure looks like that. It's not just me saying that. I think any reasonable person will eventually be talked into the position that p(doom) is pretty high.",
+       "prompt": "When asked if his mainline scenario is humanity getting wiped out in the next decade or so",
+       "stance": "concerned",
+       "start": 6.7,
+       "end": 26.0,
+       "quoteStart": 13.2,
+       "transcript": "PDoom is pretty high. And would you say your mainline scenario is that humanity gets wiped out in the next decade or so? It sure looks like that. So, it's not just me saying that. I think any reasonable person will eventually be talked into the position that P Doom is pretty high. I'm Carl Fineman and you're"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Carl Shulman",
+   "role": "AI forecaster & researcher",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "KUieFuV1fuo",
+     "title": "Carl Shulman (Pt 2) - AI Takeover, Bio & Cyber Attacks, Detecting Deception, & Humanity's Far Future",
+     "channel": "Dwarkesh Patel",
+     "published": "2023-06-26",
+     "quotes": [
+      {
+       "id": "aq0154",
+       "text": "In the recent AI surveys, close to half were putting around 10% risk of an outcome from AI close to as bad as human extinction. [...] Compared to the typical AI expert, I am estimating a higher risk.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 8715.7,
+       "end": 8751.9,
+       "quoteStart": 8716.0,
+       "transcript": "about their answers. In the recent AI surveys, close to half were putting around 10% risk of an outcome from AI close to as bad as human extinction and then another large chunk, 5% said that was the median. Compared to the typical AI expert I am estimating a higher risk. Also on the topic of takeoff, in the AI expert survey the general argument for intelligence"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Curtis Huebner",
+   "role": "AI alignment researcher (formerly EleutherAI)",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "9s3XctQOgew",
+     "title": "Curtis Huebner—AGI by 2028, 90% Doom",
+     "channel": "The Inside View",
+     "published": "2023-07-16",
+     "quotes": [
+      {
+       "id": "aq0151",
+       "text": "I think I would say we are 90[%] toast.",
+       "prompt": "When asked how pessimistic he is about AI being an extinction risk",
+       "stance": "concerned",
+       "start": 628.4,
+       "end": 650.5,
+       "quoteStart": 640.1,
+       "transcript": "how how pessimistic are you about AI uh being an Extinction risk and like more generally like what are your like timelines how do you see the filtrate the next in the next few years if she asks to ask me for a number I think I would say like we are 90 toast and the reason I'm saying 90 instead of"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jacob Coxon",
+   "role": "Former Anthropic employee & whistleblower",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "veP6jdvy7j8",
+     "title": "BREAKING: Anthropic Whistleblower Jacob Coxon Warns Of ‘Human Extinction’ At NYC Council Hearing",
+     "channel": "Forbes Breaking News",
+     "published": "2026-10-05",
+     "quotes": [
+      {
+       "id": "aq0052",
+       "text": "On the current path, I think it is more likely than not that humanity loses control to these AIs, and it could end in human extinction.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 135.5,
+       "end": 147.2,
+       "quoteStart": 135.8,
+       "transcript": "But on the current path, I think it ismore likely than not that humanity loses control to these AIsand it could end in human extinction."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jeremie Harris",
+   "role": "Co-founder & CEO, Gladstone AI",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "4jmFcE4WZ7M",
+     "title": "“AI Chernobyl” Will Scare Trump and Xi To Order An Immediate Pause — Jeremie & Edouard Harris",
+     "channel": "Doom Debates",
+     "published": "2026-10-20",
+     "quotes": [
+      {
+       "id": "aq0065",
+       "text": "If we just, in a vacuum, say things proceed as they appear to be proceeding, what's your p(doom)? I'm pretty goddamn pessimistic. [...] I might be sitting at like 60, 70%, something like that.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 5022.4,
+       "end": 5046.4,
+       "quoteStart": 5022.7,
+       "transcript": "If we just like in a vacuum say, you know, things proceed as they as they appear to be proceeding, like what's your P(doom)? I'm pretty goddamn pessimistic and and you know, some combination of of you know, weaponization um versus uh loss of control, I don't know. I I I might be sitting at like 60, 70%, something like that. Um, by the way, I mean"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jesse Hoogland",
+   "role": "Executive Director, Timaeus; AI alignment researcher",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "713KyknwShA",
+     "title": "Jesse Hoogland–AI Risk, Interpretability",
+     "channel": "The Inside View",
+     "published": "2023-07-06",
+     "quotes": [
+      {
+       "id": "aq0137",
+       "text": "On a good day, like coin flip odds, maybe 60% odds of doom.",
+       "prompt": "When asked for his probability of doom",
+       "stance": "concerned",
+       "start": 221.0,
+       "end": 229.5,
+       "quoteStart": 225.9,
+       "transcript": "So what's the actual probability? On a good day, like coin flip odds, maybe 60% odds of doom."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Owain Evans",
+   "role": "AI alignment researcher",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "evhOMkN0tYc",
+     "title": "The Hinton Lectures™ 2025 - AIs Behaving Badly (Night 2) | Owain Evans",
+     "channel": "The Hinton Lectures™",
+     "published": "2025-12-10",
+     "quotes": [
+      {
+       "id": "aq0074",
+       "text": "It's quite plausible that in this situation eventually the AIs would win if they had the motivation to try to take over from humans. What would the end point of loss of control be? Part of it is permanent disempowerment for humans. Humans would not have control of their future. And a second possibility is human extinction or large-scale loss of life.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 1096.7,
+       "end": 1139.7,
+       "quoteStart": 1097.0,
+       "transcript": "masters. In science fiction, the AIs usually lose, but it's quite plausible that in this situation eventually the AIs would win if they had the motivation to try to take over from humans. What would the end point of loss of control be? Well, part of it is permanent disempowerment for humans. Humans would not have control of their future. And a second possibility is human extinction or large scale loss of life. And it's this possibility of human extinction um that"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ozzie Gooen",
+   "role": "Founder, Quantified Uncertainty Research Institute",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "6re47zw_6g0",
+     "title": "AI could give humans MORE control — Ozzie Gooen",
+     "channel": "Doom Debates",
+     "published": "2025-04-24",
+     "quotes": [
+      {
+       "id": "aq0043",
+       "text": "I agree with that statement and I would sign the thing.",
+       "prompt": "Asked whether he would sign the statement that mitigating the risk of extinction from AI should be a global priority alongside pandemics and nuclear war",
+       "stance": "concerned",
+       "start": 457.5,
+       "end": 478.4,
+       "quoteStart": 469.1,
+       "transcript": "this is one that comes up okay This sounds obvious, but then would you sign the statement on AI risk, which says mitigating the risk of extinction from AI should be a global priority alongside other societal scale risks such as pandemics and nuclear war? So, I agree with that statement and I would sign the thing. Um, I do think that you kind of"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roon",
+   "role": "OpenAI researcher, pseudonymous X account",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "GfgKQpevnUE",
+     "title": "Roon vs. Liron: AI Doom Debate",
+     "channel": "Doom Debates",
+     "published": "2024-12-18",
+     "quotes": [
+      {
+       "id": "aq0377",
+       "text": "[I] think, okay, you have this incredibly powerful technology. Of course there's some existential risk from it. It would be logically incoherent to be like [...] it's potentially going to run the whole world and also there's no existential risk from creating it. [...] So of course it should be dealt with very carefully.",
+       "prompt": "When asked if he would sign the statement on extinction risk from AI",
+       "stance": "concerned",
+       "start": 2431.2,
+       "end": 2506.5,
+       "quoteStart": 2472.0,
+       "transcript": "totally okay all right so let me ask you this then uh going back to AI risk would you sign the famous statement on AI risk that says quote mitigating the risk of Extinction from AI should be a global priority alongside other societal scale risks such as pandemics and nuclear war oh obviously yeah totally on board great yeah I mean that that checks out I mean cuz you know even open AI leadership that's not known for being like necessarily I mean you don't have to comment on this but they don't have the reputation as being like the number one safety Advocates but they pretty much all sign the letter so I feel like the letter is like not that hard to sign right no it's not a very high bar um I think okay you have this incredibly powerful technology um of course there's some existential risk from it it would be it would be like logically incoherent to be like this this thing is going to change every and it's like potentially going to run the whole world and also there's no existential risk from creating it uh it it doesn't it really doesn't make sense um so of course it should be dealt with very carefully"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Steven Byrnes",
+   "role": "AGI safety researcher, Astera Institute",
+   "group": "AI researchers & safety",
+   "videos": [
+    {
+     "id": "_ZRUq3VEAc0",
+     "title": "The Man Who Might SOLVE AI Alignment — Dr. Steven Byrnes, AGI Safety Researcher @ Astera Institute",
+     "channel": "Doom Debates",
+     "published": "2025-08-01",
+     "quotes": [
+      {
+       "id": "aq0331",
+       "text": "I don't know, like, 90% or something, but, you know, I kind of pulled that number out of my ass, so take it for whatever it is.",
+       "prompt": "When asked for his p(doom)",
+       "stance": "concerned",
+       "start": 7915.2,
+       "end": 7930.1,
+       "quoteStart": 7920.0,
+       "transcript": ">> Dr. Steven Burns, what's your Poom? Uh, I don't know, like I 90% or something, but you know, I kind of pulled that number out of my ass, so take it for whatever it is."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bernie Sanders",
+   "role": "U.S. Senator (I-VT)",
+   "group": "Policy & government",
+   "videos": [
+    {
+     "id": "IS2OBsn-mHY",
+     "title": "Bernie Sanders, AOC introduce bill to impose AI data center moratorium",
+     "channel": "ABC News",
+     "published": "2026-03-25",
+     "quotes": [
+      {
+       "id": "aq0093",
+       "text": "I think in a sane world what happens is the leadership of the United States sits down with the leadership in China and leadership around the world to work together so that we don't go over the edge and create a technology which could perhaps destroy humanity.",
+       "prompt": "When asked about the argument that slowing AI would let China pull ahead",
+       "stance": "concerned",
+       "start": 1403.3,
+       "end": 1461.3,
+       "quoteStart": 1433.2,
+       "transcript": ">> um one of the most common that comes up when this idea of raised is that we're in an AI race with China and that slowing down the progress of AI development in any way would give China an advantage whether that's economic national security. I'm curious, you know, when that critique is raised to you, what do you say to that? Is that something you're concerned? Well, I think the good news here and it's not widely known is there are a number of Chinese scientists who share the same concern that American scientists uh are worried about and that is if we don't get a handle on AI they're going to be enormous existential consequences. So I think in a sane world what happens is the leadership of the United States sits down with the leadership in China and leadership around the world to work together so that we don't go over the edge and create a technology which could perhaps destroy humanity. But I would"
+      },
+      {
+       "id": "aq0094",
+       "text": "And again, there is literally an existential threat to the existence of the human race.",
+       "prompt": "When asked whether the Democratic Party is taking AI seriously enough",
+       "stance": "concerned",
+       "start": 1621.5,
+       "end": 1655.8,
+       "quoteStart": 1648.4,
+       "transcript": ">> Post. Senator, uh do you think the Democratic Party is taking the threat of AI seriously enough? And can you talk a little bit about AI's influence in elections? They put out a lot of money in the last primary. No, I don't think the Democratic [clears throat] Party leadership is taking this issue anywhere near as serious seriously as it should. We need to develop a sense of urgency here. The economic impacts are going to be enormous. The impacts on our children will be enormous. And again, there is literally an existential threat to the existence of the human race. Now, you"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Beatrice Fihn",
+   "role": "Former Executive Director, ICAN (Nobel Peace Prize 2017)",
+   "group": "Policy & government",
+   "videos": [
+    {
+     "id": "PIQVZ5T517M",
+     "title": "Championing the bill to prohibit superintelligent AI | ControlAI |  London, 7 September 2026",
+     "channel": "ControlAI",
+     "published": "2026-09-14",
+     "quotes": [
+      {
+       "id": "aq0196",
+       "text": "AI company CEOs have repeatedly warned us that superintelligent AI has a 10 to 25% chance of causing human extinction. And that number is crazy [...]. It's not a level of risk [...] we should accept because these are our lives and future lives at stake. And the only rational path forward is really to ensure that we do not build things that we cannot control.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 461.9,
+       "end": 490.1,
+       "quoteStart": 462.2,
+       "transcript": "course, while AI could help create a dramatically better future, AI company CEOs have repeatedly warned us that super intelligent AI has a 10 to 25% chance of causing human extinction. And that number is is crazy to things. It's not a level of risk that is something we should accept because these are our lives and future lives at stake. And the only rational path forward is really to ensure that we do not build things that we cannot control. Uh last"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Helen Toner",
+   "role": "AI policy researcher, CSET; former OpenAI board member",
+   "group": "Policy & government",
+   "videos": [
+    {
+     "id": "NuJ2MBzIO0M",
+     "title": "This Week with George Stephanopoulos Full Broadcast - Sunday, August 2, 2026",
+     "channel": "ABC News",
+     "published": "2026-08-02",
+     "quotes": [
+      {
+       "id": "aq0089",
+       "text": "I think it's important to take seriously the possibility that AI could become more powerful than humans, because that is what we are explicitly trying to build. The top AI companies are saying they don't just want to build human-level AI, they want to build superintelligence, which is far smarter than us. [...] I think it's clear that we're not on track to really have a say in the way that our future turns out.",
+       "prompt": "When asked how seriously she takes the concern about a possible extinction event",
+       "stance": "concerned",
+       "start": 1758.4,
+       "end": 1802.6,
+       "quoteStart": 1766.2,
+       "transcript": ">> HOW SERIOUSLY DO YOU TAKE THIS CONCERN ABOUT A POSSIBLE EXTINCTION EVENT? >> I THINK IT'S IMPORTANT TO TAKE SERIOUSLY THE POSSIBILITY THAT AI COULD BECOME MORE POWERFUL THAN HUMANS, BECAUSE THAT IS WHAT WE ARE EXPLICITLY TRYING TO BUILD. THE TOP AI COMPANIES ARE SAYING THEY DON'T JUST WANT TO BUILD HUMAN LEVEL AI, THEY WANT TO BUILD SUPERINTELLIGENCE, WHICH IS FAR SMARTER THAN US. I THINK THE DETAILS OF. DOES THAT LEAD TO FULL HUMAN EXTINCTION, WHERE EVERY SINGLE PERSON IS DEAD? OR DOES THAT LEAD TO A DIFFERENT DYSTOPIAN SCENARIO WHERE THE AI IS IN CONTROL AND WE'VE LOST THE ABILITY TO DICTATE OUR FUTURE? THAT'S A LITTLE BIT, YOU KNOW, MORE FINE TOOTHED THAN I THINK WE NEED RIGHT NOW. I THINK IT'S CLEAR THAT WE'RE NOT ON TRACK TO REALLY HAVE A SAY IN THE WAY THAT OUR FUTURE TURNS OUT."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Yuval Noah Harari",
+   "role": "Historian & author",
+   "group": "Science, academia & authors",
+   "videos": [
+    {
+     "id": "XmhLmZwc2es",
+     "title": "Disruption, Democracy & the Global Order – Yuval Noah Harari at the University of Cambridge",
+     "channel": "Yuval Noah Harari ",
+     "published": "2024-03-11",
+     "quotes": [
+      {
+       "id": "aq0404",
+       "text": "Within a few more years AI could escape our control and either enslave or annihilate us.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 344.1,
+       "end": 361.9,
+       "quoteStart": 344.4,
+       "transcript": "our culture and our politics within a few more years AI could Escape our control and either enslave or annihilate us and one of the most important things"
+      }
+     ]
+    },
+    {
+     "id": "8_ytuERibDY",
+     "title": "FULL INTERVIEW: Ari Melber & Yuval Noah Harari on MSNBC’s The Beat (November 2023)",
+     "channel": "Yuval Noah Harari ",
+     "published": "2024-01-08",
+     "quotes": [
+      {
+       "id": "aq0066",
+       "text": "It's not just the ecological damage. We now have an entire menu to choose from of how we might destroy ourselves, not just with nuclear war, but also with bioterrorism, or maybe with the development of powerful new AI tools that will get out of our control.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 1971.1,
+       "end": 1997.2,
+       "quoteStart": 1971.4,
+       "transcript": "our own civilization and it's not just the ecological damage we now have an entire menu to choose from of how we might destroy ourselves not just with nuclear war but also you know with with biot terrorism or maybe with the development of powerful new AI tools that will get out of our control so"
+      }
+     ]
+    },
+    {
+     "id": "TKopbyIPo6Y",
+     "title": "Artificial Intelligence, Democracy, & the Future of Civilization | Yoshua Bengio & Yuval Noah Harari",
+     "channel": "Yuval Noah Harari ",
+     "published": "2023-06-01",
+     "quotes": [
+      {
+       "id": "bm061",
+       "text": "Because again, it's really an existential risk to humanity, and what we need above all is time. Human societies are extremely adaptable, we are good at it, but it takes time.",
+       "prompt": "When asked why he signed the letter calling for a pause on AI development",
+       "stance": "concerned",
+       "start": 477.1,
+       "end": 540.2,
+       "quoteStart": 506.2,
+       "transcript": "Marie you are both signatories to a letter that essentially uh asks companies behind the development of this technology in response to what Professor bengio just laid out to take a pause on what they're doing why that letter I think again sort of we were just discussing what brought all this to a higher level of public cognizance that letter certainly did did the trick why was it important for you to attach your name to it no because again it's really an existential risk to humanity and what we need above all is time human societies are extremely adaptable we are good at it but we it takes time and if you look for instance at the at the last time that we had a major technological Revolution the Industrial Revolution it took us many generations to figure out how to build a relatively good"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Peter Berezin",
+   "role": "Chief Global Strategist, BCA Research",
+   "group": "Science, academia & authors",
+   "videos": [
+    {
+     "id": "nJhlqUxTM0U",
+     "title": "Top Economist Sees AI Doom Coming — Dr. Peter Berezin, BCA Research",
+     "channel": "Doom Debates",
+     "published": "2025-04-09",
+     "quotes": [
+      {
+       "id": "aq0418",
+       "text": "I'm gonna say like 75% [...] I think it's quite, quite, quite high.",
+       "prompt": "When asked for his p(doom)",
+       "stance": "concerned",
+       "start": 2065.7,
+       "end": 2083.6,
+       "quoteStart": 2070.5,
+       "transcript": "Dr. Peter Berisen, what is your P doom? I'm gonna say like 75% which is by the way exactly the same probability I attached to a recession in the US this year. I think it's high. I think it's quite quite quite high. Um,"
+      },
+      {
+       "id": "aq0419",
+       "text": "I'm open to the possibility that AI could wipe us out in a fairly short horizon of a couple of decades, and I'm also in agreement that we should do what we can to avoid those risks. I'm just skeptical that we'll survive.",
+       "prompt": "When asked whether he and Liron differ only on the time scale of doom",
+       "stance": "concerned",
+       "start": 3186.9,
+       "end": 3222.2,
+       "quoteStart": 3203.6,
+       "transcript": "there's all kinds of doom. It's I like to joke that everybody's a doomer. The only question is time scale, right? So are you just a quadrillion year doomer or are you like a 20-year doomer? I'm more like a 20-year doomer. Um, so, so I think you and I are just disagreeing on the time scale of doom. Is that fair to say? I I'm open to the possibility that AI could wipe us out in a fairly short horizon of a couple of uh, decades. Uh, and I'm also in agreement that we should do what we can to avoid those risks. I'm just skeptical that we'll survive. And"
+      },
+      {
+       "id": "bm085",
+       "text": "That to me is a very risky scenario. If those robots have higher intelligence than us and have their own goals that are distinct from ours, that's going to cause a lot of problems. And that's where my high p(doom) comes from.",
+       "prompt": "When asked about robots that are indistinguishable from humans",
+       "stance": "concerned",
+       "start": 4097.2,
+       "end": 4162.4,
+       "quoteStart": 4140.2,
+       "transcript": "you're it sounds like you're you're banking a lot on the essentialism of like, okay, you're interacting with a human. It's not an AI. But like how close can it get? I mean, what if it was a robot that had like, you know, a human mask that was very convincing? Like how, you know what I'm saying? Like how is how how much of a soul do we need here? Yeah. I think that's where the question becomes sort of uh existential. Like if you have robots that for all intents and purposes are substitutable for humans or at least we don't make it much of a distinction between right and why wouldn't they be according to your own future. But then we've got a completely different society where it's not just humans and their uh technology being supplemented by AI. We've got humans living amongst uh robots sort of like a bladeunner type of uh scenario. That to me is a very risky scenario, right? If those uh robots have uh higher intelligence than us and have their own goals that are distinct from ours, that's going to cause a lot of problems. And that's where my high P doom comes from. Okay. Gotcha. Gotcha. All right. I"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Noah Smith",
+   "role": "Economist & writer, Noahpinion",
+   "group": "Science, academia & authors",
+   "videos": [
+    {
+     "id": "PcNGuJKGzBc",
+     "title": "This Top Economist's P(Doom) Just Shot Up 10x! Noah Smith Returns To Explain His Update",
+     "channel": "Doom Debates",
+     "published": "2026-03-17",
+     "quotes": [
+      {
+       "id": "aq0380",
+       "text": "I think extremely powerful AI will be more like a genie before it becomes like a god. And that's why my p(doom) has risen, because a genie is more dangerous than a god.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 294.2,
+       "end": 309.1,
+       "quoteStart": 294.5,
+       "transcript": "uh I I think extremely powerful AI will be more like a a jin or genie before it becomes like a god. And that's why my pdoom has risen because a genie is more dangerous than a god."
+      },
+      {
+       "id": "aq0381",
+       "text": "But the genie type of AI, the risk of extinction or civilizational collapse from that does not seem small to me. It seems like something more robust, larger.",
+       "prompt": "When asked what his p(doom) is now",
+       "stance": "concerned",
+       "start": 324.2,
+       "end": 388.3,
+       "quoteStart": 373.7,
+       "transcript": ">> So, in your last episode with me a couple months ago, you said that your P doom is 0.1% as in the risk of total extinction cuz we talked about different senses of doom, >> right? >> What's your P doom now? >> Maybe civilizational collapse would have been like 1% or something point. You know, humans are are it's hard to hard to kill us off entirely. like it's it's rare that species like us go extinct, but then but civilizational collapse maybe would have been 1%. I I think if we're talking about like long-term super intelligence like machine god kind of thing, that's still pretty much where I am. I think it's just uh you know um it's easier to bring down civilization than to than to kill off the species. But you know it's it's small enough where it feels small and and you know Daniel Conorman and many others have showed that humans aren't very good at estimating small probabilities but it feels small. But the genie type of AI the the risk of uh extinction or civilizational collapse from that does not seem small to me. It seems like something more robust larger. And the"
+      },
+      {
+       "id": "aq0382",
+       "text": "10% is very, very high. 10% existential risk is extremely high to me.",
+       "prompt": "When asked why he cares, given his p(doom) of 10% is much lower than Liron's",
+       "stance": "concerned",
+       "start": 2516.0,
+       "end": 2549.4,
+       "quoteStart": 2540.6,
+       "transcript": ">> It's just weird though because you're you're passionately giving me advice on how to supposedly achieve my goals better, but your PDM is much lower than my PD, especially probability of >> 10%. >> So, so you're giving me advice on how to go shape policy in a way that you then think is bad. No. Right. So, why are you so passionate about giving me this advice? >> You are incorrect. Once again, you have guessed incorrectly. Um, no, you're wrong. I do not think that. So, 10% is very, very high. 10% existential risk is extremely high to me."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Geoffrey Miller",
+   "role": "Evolutionary psychologist, University of New Mexico",
+   "group": "Science, academia & authors",
+   "videos": [
+    {
+     "id": "MtMxdIV3sYM",
+     "title": "Top Professor Condemns AGI Development: “It’s Frankly Evil” — Geoffrey Miller",
+     "channel": "Doom Debates",
+     "published": "2025-07-24",
+     "quotes": [
+      {
+       "id": "c0640",
+       "text": "50%. [...] But also with broad uncertainty and margins of error, and for me it's extremely contingent on human behavior and societal reactions to AI. So I think we could push the p(doom) as low as 5% in this century, and I think if we were really stupid, we could push it as high as 80%.",
+       "prompt": "Asked for his p(doom)",
+       "stance": "concerned",
+       "start": 3931.1,
+       "end": 3968.7,
+       "quoteStart": 3935.4,
+       "transcript": ">> Professor Jeffrey Miller, what's your P Doom? >> 50%. >> Wow. Same as mine. We're two P's in a pod here. >> But also with broad uncertainty and and margins of error. and and for me it's extremely contingent on human behavior and societal reactions to AI. So I think we could push the P doom as low as 5% in this century and I think we could if we were really stupid we could push it as high as 80%."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Michael Ellsberg",
+   "role": "Author; son of Pentagon Papers whistleblower Daniel Ellsberg",
+   "group": "Science, academia & authors",
+   "videos": [
+    {
+     "id": "K2F5tCWpPJ8",
+     "title": "Facing AI Doom, Lessons from Daniel Ellsberg (Pentagon Papers) — Michael Ellsberg",
+     "channel": "Doom Debates",
+     "published": "2025-11-29",
+     "quotes": [
+      {
+       "id": "aq0426",
+       "text": "[On superintelligent AI:] We're about to end all that. We really are. Once you release an entity that is better at doing what we've done to the rest of the planet as us, our little dream time here is gone. It's over.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 4193.2,
+       "end": 4208.1,
+       "quoteStart": 4193.5,
+       "transcript": "kids. We're about to end all that. We really are. Once you release an entity that is better at doing what we've done to the rest of the planet as us, our little dream time here is gone. It's over."
+      },
+      {
+       "id": "aq0427",
+       "text": "Actual robust ASI that is widely regarded as smarter than humans in all or nearly all domains, if that arises anywhere on planet Earth, then everyone dies, just like the book title, If Anyone Builds It, Everyone Dies. And so I would say conditional on ASI, my p(doom)'s 99%.",
+       "prompt": "When asked for his p(doom)",
+       "stance": "concerned",
+       "start": 4217.3,
+       "end": 4259.6,
+       "quoteStart": 4229.7,
+       "transcript": ">> Michael Ellburg? What is your pdoom? >> It's a conditional pdoom. So just like the book title, if everyone builds it, the if there is a conditional, then everyone dies. I'm on board with that. My pdoom. If there is a ASI, actual robust ASI that is widely regarded as smarter than humans in all or nearly all domains. If that arises anywhere on planet earth then you know everyone dies just like the book title if anyone builds it everyone dies and so I would say conditional on ASI I would my pun's 99% you know within I don't know how"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Robert Wright",
+   "role": "Author & host, Nonzero podcast",
+   "group": "Science, academia & authors",
+   "videos": [
+    {
+     "id": "5oMxw-JVpWg",
+     "title": "Averting a Superintelligence Takeover | Robert Wright & Andrea Miotti",
+     "channel": "Nonzero",
+     "published": "2026-03-30",
+     "quotes": [
+      {
+       "id": "c0534",
+       "text": "I'm personally convinced that [AI taking over]'s something we can't rule out and should think about and take precautions against.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 128.8,
+       "end": 137.7,
+       "quoteStart": 129.1,
+       "transcript": "I'm personally convinced that it's it's something we can't rule out and should think about and take precautions against. Um, but the thing I like about"
+      }
+     ]
+    },
+    {
+     "id": "vkdEPdDXt_c",
+     "title": "AI Obsession And The Coming Storm | An Interview With Robert Wright",
+     "channel": "Novara Media",
+     "published": "2025-07-29",
+     "quotes": [
+      {
+       "id": "aq0286",
+       "text": "I think the chances of true doom are significant enough that we should be taking them seriously, and almost no one in power is acting as if we should be.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 836.3,
+       "end": 848.3,
+       "quoteStart": 836.6,
+       "transcript": "in their own right. Um but I you know I think the chances of true doom are significant enough that we should be taking them seriously and almost no one in power is acting as if we should be."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Francis Fukuyama",
+   "role": "Political scientist & author, Stanford",
+   "group": "Science, academia & authors",
+   "videos": [
+    {
+     "id": "KIn-1EuXx78",
+     "title": "Why I Can’t Stop Thinking About ‘The End of History’ | The Ezra Klein Show",
+     "channel": "The Ezra Klein Show",
+     "published": "2026-09-11",
+     "quotes": [
+      {
+       "id": "aq0006",
+       "text": "I do not know whether it's possible to control this technology. [...] There may be certain things that you can't really [...] deal with. So yeah, maybe it's going to be the end of us all.",
+       "prompt": "On whether rival states can trust each other to restrain AI",
+       "stance": "concerned",
+       "start": 3984.8,
+       "end": 4067.4,
+       "quoteStart": 4043.4,
+       "transcript": ">> One thing I've heard people worry about is whether or not even if you could imagine a deal whether or not that kind of deal would be verifiable, trustworthy. >> Yeah. People will say, \"I agree that China's not going to want a self-improving model able to break into classified computers running wild.\" But at the same time, they'll say, \"But China's probably more likely than we are given the way they can wall things off from their media, etc. to say that seems like a quite powerful weapon to have. Let's actually bring the very best scientists into the government. let's give them the resources they really need >> and let's have them create something on our behalf that we can use the way >> we want to use it. >> So to the extent this is a powerful weapon >> um a state that is good at creating things is going to try to create that weapon internally and so you can't trust the deal. You have to simply act as if the other partner is untrustworthy. Do you buy that? >> I'm afraid that a lot of that logic is inevitable. uh yeah I do not know whether it's possible to control this technology. Uh even a powerful state like China is going to have trouble doing that and when you have a globally competitive world um you know there may be certain things that you can't really uh uh get the capacity to to deal with. So yeah maybe maybe it's going to be the end of us all."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nick Bostrom",
+   "role": "Philosopher; author, Superintelligence",
+   "group": "Science, academia & authors",
+   "videos": [
+    {
+     "id": "Ic5dxeymCts",
+     "title": "Nick Bostrom on Artificial Intelligence and Existential Risks",
+     "channel": "singularitysummit",
+     "published": "2012-02-15",
+     "quotes": [
+      {
+       "id": "aq0403",
+       "text": "If something is going to cause an existential disaster ever, we're looking back, what was the most likely way for that to have happened, then things like superintelligence and nanotechnological weapon systems, in my view, would rank high up that list.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 797.3,
+       "end": 814.2,
+       "quoteStart": 797.6,
+       "transcript": "something is going to cause an existential disaster ever we're looking back what was the most likely way for that to have happened then things like super intelligence and nanotechnological weapon systems in my view would rank high high up that list at least in the"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Samo Burja",
+   "role": "Founder, Bismarck Analysis",
+   "group": "Science, academia & authors",
+   "videos": [
+    {
+     "id": "fBPOFeWI88k",
+     "title": "AI Meets Geopolitics w/ Samo Burja and Nathan Labenz",
+     "channel": "Upstream with Erik Torenberg",
+     "published": "2024-12-19",
+     "quotes": [
+      {
+       "id": "aq0092",
+       "text": "I think that it is best if artificial intelligence is a peaceful technology for two reasons. First, we do invite existential risk, like extinction, into the equation if we're trying to develop literally weaponized or malevolent AI.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 3577.2,
+       "end": 3598.4,
+       "quoteStart": 3577.5,
+       "transcript": "breakthroughs I think that it is best if artificial intelligence is a peaceful technology for two reasons first we do invite existential risk like andum Extinction into the equation if we're trying to develop literally weaponized or malevolent AI dude Skynet is not just"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Scott Alexander",
+   "role": "Writer, Astral Codex Ten",
+   "group": "Science, academia & authors",
+   "videos": [
+    {
+     "id": "htOvH12T7mU",
+     "title": "2027 Intelligence Explosion: Month-by-Month Model — Scott Alexander & Daniel Kokotajlo",
+     "channel": "Dwarkesh Patel",
+     "published": "2025-04-03",
+     "quotes": [
+      {
+       "id": "c0703",
+       "text": "My p(doom) is the lowest of anyone on the team. I'm more like 20%.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 5730.5,
+       "end": 5736.3,
+       "quoteStart": 5730.8,
+       "transcript": "related to that, my p(doom) is the lowest of anyone on the team. I’m more like 20%."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tobias Rose-Stockwell",
+   "role": "Author, The Outrage Machine; host, Into the Machine",
+   "group": "Science, academia & authors",
+   "videos": [
+    {
+     "id": "wsAJEys2TtI",
+     "title": "The odds of it getting out. w/Nate Soares",
+     "channel": "Into The Machine with Tobias Rose-Stockwell",
+     "published": "2026-09-16",
+     "quotes": [
+      {
+       "id": "aq0070",
+       "text": "I do think that they have the potential to get away from us and cause enormous damage and, potentially, if things spin far out of control, actually cause an extinction-level event. That is not off the table by any means.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 2505.8,
+       "end": 2524.0,
+       "quoteStart": 2506.1,
+       "transcript": "kill us. I do think that they have the potential to get away from us and cause enormous damage and potentially if things [snorts] spin far out of control, [music] actually cause an extinction level event. That is not off the table by [music] any means."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Liron Shapira",
+   "role": "Host, Doom Debates",
+   "group": "Media, hosts & commentators",
+   "videos": [
+    {
+     "id": "_sksNkjT-wA",
+     "title": "AI Will Kill Us All — Liron Shapira on The Flares",
+     "channel": "Doom Debates",
+     "published": "2024-12-27",
+     "quotes": [
+      {
+       "id": "aq0299",
+       "text": "I agree with Eliezer Yudkowsky where I think we're about to go extinct, very likely. And I don't think humanity is showing the kind of urgency that we would need if we were going to survive. So now I can't look away from the disaster.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 76.8,
+       "end": 93.7,
+       "quoteStart": 77.1,
+       "transcript": "underrated topic because I agree with Ali asra owski where I think we're about to go extinct very likely and I don't think humanity is showing the kind of urgency that we would need if we were going to survive so now I can't look away can't look away from the disaster"
+      }
+     ]
+    },
+    {
+     "id": "59PTmetkPCY",
+     "title": "Can GPT o1 Reason? | Liron Reacts to Tim Scarfe & Keith Duggar",
+     "channel": "Doom Debates",
+     "published": "2024-09-18",
+     "quotes": [
+      {
+       "id": "c0621",
+       "text": "We're trying to predict how powerful AIs are going to be. That's what everybody's interested in, that's what's economically valuable, that's what threatens the destruction of the human species in our lifetimes: how powerful AI is going to be at optimizing the universe.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 2078.7,
+       "end": 2101.1,
+       "quoteStart": 2079.0,
+       "transcript": "semantics slap fight what's the point of all this well we're trying to predict how powerful AIS are going to be that's what everybody's interested in that's what's economically valuable that's what threatens the destruction of the human species in our lifetimes how powerful AI is going to be at optimizing the Universe I think we can all agree okay a"
+      }
+     ]
+    },
+    {
+     "id": "58T1Ig56EHU",
+     "title": "David Shapiro Doesn't Get PauseAI | Liron Reacts",
+     "channel": "Doom Debates",
+     "published": "2024-08-16",
+     "quotes": [
+      {
+       "id": "c0620",
+       "text": "We can have short-term AI, but the moment we get to AGI, superintelligent AGI, we're just all doomed. We don't get to win, we don't get to actually use it to win a war. We're just all doomed. AI wins and humanity loses.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 2108.2,
+       "end": 2122.3,
+       "quoteStart": 2108.5,
+       "transcript": "little bit right we can have short-term AI but the moment we get to AGI super intelligent AGI we're just all doomed we don't get to win we don't get to actually use it to win a war we're just all doomed AI wins and Humanity loses if"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Garrison Lovely",
+   "role": "Journalist covering AI",
+   "group": "Media, hosts & commentators",
+   "videos": [
+    {
+     "id": "VZ94J4DBRkw",
+     "title": "Eliezer Yudkowsky Tried to “Coup the World”?! — Garrison Lovely, Author of \"Obsolete\"",
+     "channel": "Doom Debates",
+     "published": "2026-09-29",
+     "quotes": [
+      {
+       "id": "aq0417",
+       "text": "If we stop it, we will not go extinct from AI. If we build it as fast as possible, then I think it's kind of like a coin flip.",
+       "prompt": "When asked for his probability of AI-driven extinction by 2050",
+       "stance": "concerned",
+       "start": 2033.9,
+       "end": 2067.5,
+       "quoteStart": 2057.7,
+       "transcript": ">> And so just based on all our discussion so far, where do you net out then on P extinction largely driven by AI by 2050? Okay, rough roughly where do you net out? H zero to 50 [snorts] and >> zero to 50. Come [laughter] on. Zero. >> Yeah. I mean like if we stop it, we will not go extinct from AI. If we build it as fast as possible, then I think it's kind of like a coin flip. How well like"
+      },
+      {
+       "id": "c0492",
+       "text": "[...] I think if it's even a tenth of that, every time people are doing this, they're rolling the dice with humanity, even just less than a percentage chance of extinction. That's still crazy high. Totally unacceptable.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 4859.3,
+       "end": 4873.1,
+       "quoteStart": 4859.6,
+       "transcript": "you know, I think if it's even a tenth of that, like every time people are doing this, they're like rolling the dice with humanity, even just like less than a percentage chance of extinction. That's still crazy high. Like totally unacceptable."
+      }
+     ]
+    },
+    {
+     "id": "z1GBxrR3aeM",
+     "title": "Stopping AI’s ‘Obsoleting Project’ | Garrison Lovely | TMR",
+     "channel": "The Majority Report w/ Sam Seder",
+     "published": "2026-09-27",
+     "quotes": [
+      {
+       "id": "aq0190",
+       "text": "This doesn't need to be sudden or imminent to be very concerning. [...] If it's happening gradually, where machines just replace us and take over the world because it's economically useful to do that, then we could just bit by bit cede control to the machines until we're just not really in control of the world anymore.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 840.9,
+       "end": 870.5,
+       "quoteStart": 841.2,
+       "transcript": "is like this doesn't need to be sudden or imminent to be very concerning. I think we're focusing on like extinction within 3 years which is a claim that's being tossed around and and I don't think that's super likely. Um but if it's like happening gradually where machines just replace us and take over the world because it's economically useful to do that um then we could just bit by bit seed control to the machines until we're just like not really in control of the world anymore or the people who own the"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "John Sherman",
+   "role": "Host, For Humanity: An AI Risk Podcast",
+   "group": "Media, hosts & commentators",
+   "videos": [
+    {
+     "id": "PayBks0FBpw",
+     "title": "Keep The Future Human | Episode #62 | For Humanity: An AI Risk Podcast",
+     "channel": "For Humanity: AI Risk",
+     "published": "2025-03-26",
+     "quotes": [
+      {
+       "id": "c0652",
+       "text": "The science and the facts are beyond obvious. There is no real debate. The AI CEOs openly admit their tech has the potential to kill us all soon. All that is left is a race against time to tell people the risks big tech is taking with our lives and work like hell to save the world from AI doom.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 121.9,
+       "end": 147.3,
+       "quoteStart": 122.2,
+       "transcript": "anymore. The science and the facts are beyond obvious. There is no real debate. The AI CEOs openly admit their tech has the potential to kill us all soon. All that is left is a race against time to tell people the risks big tech is taking with our lives and work like hell to save the world from AI doom. So here"
+      }
+     ]
+    },
+    {
+     "id": "BtpGlgQ-aqE",
+     "title": "AI Risk Rising | Episode #60 | For Humanity: An AI Risk Podcast",
+     "channel": "For Humanity: AI Risk",
+     "published": "2025-02-28",
+     "quotes": [
+      {
+       "id": "aq0297",
+       "text": "I'm a dad in Baltimore who believes the frontier AI labs, like OpenAI, when they tell us their technology has the near-term future potential to end all life on Earth, that they do not understand how it works, that they do not know how to control it, and that they spend all their time and money making it stronger, not safer.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 127.9,
+       "end": 153.3,
+       "quoteStart": 128.2,
+       "transcript": "As you may know, I'm a dad in Baltimore who believes the Frontier AI labs, like Open AI, when they tell us their technology has the near-term future potential to end all life on Earth, that they do not understand how it works, that they do not know how to control it, and that they spend all their time and money making it stronger, not safer. I'm"
+      }
+     ]
+    },
+    {
+     "id": "lqrWV2AfcxY",
+     "title": "“Pause AI or We All Die” — Holly Elmore, Pause AI US",
+     "channel": "The AI Risk Network",
+     "published": "2024-05-01",
+     "quotes": [
+      {
+       "id": "c0493",
+       "text": "Today I am changing my personal p(doom). We are moving from an 80% likelihood we all die from AI to 75%. I'm taking five points off.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 157.7,
+       "end": 174.4,
+       "quoteStart": 158.0,
+       "transcript": "today I am changing my personal P Doom we are moving from an 80% likelihood we all die from AI to 75% I'm taking Five Points off um and"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nathan Labenz",
+   "role": "Host, The Cognitive Revolution",
+   "group": "Media, hosts & commentators",
+   "videos": [
+    {
+     "id": "9ZNGaSGdSSg",
+     "title": "AI Scouting Report: the Good, Bad, & Weird @ the Law & AI Certificate Program, by LexLab, UC Law SF",
+     "channel": "Cognitive Revolution \"How AI Changes Everything\"",
+     "published": "2026-03-16",
+     "quotes": [
+      {
+       "id": "aq0081",
+       "text": "I am one who takes seriously the possibility that we might go extinct as a result of AI. And I always just look back to, human history involves humans driving many other things to extinction, including our closest cousins, sometimes by accident, right?",
+       "prompt": "When asked about the policy question of regulating AI",
+       "stance": "concerned",
+       "start": 3870.3,
+       "end": 3973.3,
+       "quoteStart": 3952.2,
+       "transcript": "Number one. And number two, as a lawyer, um I have always been a fan of retroactive sort of regulations because until you really know the harm of it, it's really hard to design a good law was so far my sort of philosophy. But listening to your talk and imagine how big of a negative impact a very bad AI could give to the world. Would you sort of like think it's better to let's say you know coming up with like a regime of regulations of AI would take two or three years. Maybe we could just imagine where the AI would be for years down the line. It would be like just start to try to regulate AI from really bad behavior by the wrong doors. I'm still very hesitant of that idea because imagining two or three years down the line is very hard but also I'm nervous of just not doing anything and just sit and watch. So I I'm just >> yeah I mean I think you have your finger on the the one of the central questions certainly one you know the central policy question the technology has unbelievable upside potential and we don't want to miss out on that at the same time I am one who takes seriously the possibility that we might go extinct as a result of AI and I always just look back to like human history involves humans driving many other things to extinction, including our closest cousins, sometimes by accident, right? We were not that"
+      }
+     ]
+    },
+    {
+     "id": "QFUQ4VdGDLc",
+     "title": "#10 Nathan Labenz on the current AI state-of-the-art, the Red Team in Public project, reasons for...",
+     "channel": "Sarah",
+     "published": "2024-06-09",
+     "quotes": [
+      {
+       "id": "aq0222",
+       "text": "Big caveat: I do think people should be worried about the doom scenario. This is not to say that there's not cause for worry. My standard answer to the p(doom) question is 10 to 90%, so that's basically just a way to express radical uncertainty.",
+       "prompt": "When asked why he is not a hardcore doomer",
+       "stance": "concerned",
+       "start": 4183.1,
+       "end": 4247.7,
+       "quoteStart": 4226.1,
+       "transcript": "like that sounds really cool um maybe let's Circle back to so you said before we started recording that you had a list of some reasons why you're more optimistic than the extreme doomers um I would love to hear them I'm sure there are other people who would also love to hear them that listen to this because I think I might be in a in a doomy Echo chamber um and if nothing else it's just like bad for my mental well-being so yeah what are your reasons for not being a hardcore Doomer all right I've got eight we've touched on a few of them so I'll expand on a few and then a few um I'll just name and um probably have covered enough already big caveat is I do think people should be worried about the Doom scenario I it's this is not to say that there's not cause for worry my standard answer to the P Doom question is 10 to 90% so that's basically just you know a way to express radical uncertainty um I"
+      },
+      {
+       "id": "aq0223",
+       "text": "This is the most important issue of our time. I do think we're walking a bit of a tightrope into the future. Everything is on the table, in my view, from radically utopian to radically dystopian or even extinction-type outcomes.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 6736.9,
+       "end": 6754.5,
+       "quoteStart": 6737.2,
+       "transcript": "this is the most important issue of our time I do think we're kind of walking a bit of a tight RPP into the future everything is on the table in My View From You Know radically utopian to radically dystopian or even Extinction type outcomes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zvi Mowshowitz",
+   "role": "Writer, Don't Worry About the Vase",
+   "group": "Media, hosts & commentators",
+   "videos": [
+    {
+     "id": "NMwjqqtU5Dw",
+     "title": "Why the AI Revolution Won’t Look Like You Expect—And Why That’s More Dangerous",
+     "channel": "Accelerator Media",
+     "published": "2025-04-28",
+     "quotes": [
+      {
+       "id": "aq0159",
+       "text": "[We] want to create these things that are smarter, more capable, more efficient, more competitive, faster, copyable, better than us in all these senses. And then we want to still be in charge, and we want to still have all the resources, and we want to still determine what happens. [...] To think that this is an unlikely thing to go wrong in some sense just seems so absurd to me.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 792.5,
+       "end": 831.8,
+       "quoteStart": 792.8,
+       "transcript": "want to create these things that are like smarter, more capable, more efficient, more competitive, faster, copyable, better than us in the all these senses. And then we want to still be in charge and we want to still have all the resources and we want to still determine what happens and we want to fill our values and not what happens to them. And that's kind of weird and that's kind of hard and like that requires we actively steer things in that direction. Yes. And to the extent that's possible, it's only possible if we like really really work hard at it. And like to think that this is like an unlikely thing to go wrong in some sense just seems so absurd to me. So like"
+      }
+     ]
+    },
+    {
+     "id": "IGyrP__JnI0",
+     "title": "Is OpenAI's o3 AGI? Zvi Mowshowitz on Early AI Takeoff, Mechanize launch, & Rising p(doom)",
+     "channel": "Cognitive Revolution \"How AI Changes Everything\"",
+     "published": "2025-04-21",
+     "quotes": [
+      {
+       "id": "aq0251",
+       "text": "If you have AIs competing against each other that are steering things in some sense, I think that outcome is almost certainly existentially bad.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 6909.3,
+       "end": 6924.3,
+       "quoteStart": 6909.6,
+       "transcript": "like if you have like AIs competing against each other that are like steering things like in some sense. I think that outcome is almost certainly like existentially bad. if you have"
+      },
+      {
+       "id": "aq0252",
+       "text": "My p(doom) has gone up [...]. Humanity seems determined to die [...].",
+       "prompt": "When asked for his p(doom) today",
+       "stance": "concerned",
+       "start": 6996.1,
+       "end": 7031.3,
+       "quoteStart": 7008.5,
+       "transcript": "just So, what's your P doom today? And you know, what's your if you have to describe the narrow path that you think is most likely to avoid the pdoom, what's the brief sketch of that narrow path? Yeah. I mean like my PDM has gone up to 7 and like frankly there's a lot of like outside view slash model uncertainty slash everyone keeps being more more optimistic in that number that keeps it from going higher right like I just like humanity seems determined to die no matter how easy the problems turn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nethys",
+   "role": "Pseudonymous AI-risk commentator",
+   "group": "Media, hosts & commentators",
+   "videos": [
+    {
+     "id": "Hes10uWGP7Y",
+     "title": "This Yudkowskian Has A 99.999% P(Doom)",
+     "channel": "Doom Debates",
+     "published": "2024-11-27",
+     "quotes": [
+      {
+       "id": "aq0326",
+       "text": "I have a 99.999 maybe percent p(doom) over the next 40 years. We've practically already lost this game unless something genuinely super unlikely happens.",
+       "prompt": "When asked for his p(doom)",
+       "stance": "concerned",
+       "start": 2.5,
+       "end": 25.3,
+       "quoteStart": 2.8,
+       "transcript": "owski debating P Doom right I have a 99.999 maybe per P Doom over the next 40 years we've practically already lost this game unless something genuinely super unlikely happens"
+      },
+      {
+       "id": "c0627",
+       "text": "I'm additionally not optimistic about the societal response. I don't think we have mechanisms in culture, governance, all that kind of stuff that are going to respond to this in the very precise way that would let you escape almost certain doom.",
+       "prompt": "Asked whether Liron's recap of his very high p(doom) is right or what he would add",
+       "stance": "concerned",
+       "start": 3046.9,
+       "end": 3097.5,
+       "quoteStart": 3070.3,
+       "transcript": "NE this so to recap you basically have a very owski in position which is similar to my own you're projecting forward you think we're going to get get AGI you see a lot of different outcomes where the AGI just optimizes for some future that's not what we want you're not optimistic about alignment and so you just have a very high P doom and it sucks is that a good recap or what would you add I'm additionally not optimistic about the societal response I don't think we have mechanisms in culture governance all that kind of stuff that are going to respond to this in the very very precise way that would let you escape almost certain Doom okay so last question what do you"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rational Animations",
+   "role": "YouTube channel on AI safety & rationality",
+   "group": "Media, hosts & commentators",
+   "videos": [
+    {
+     "id": "0bnxF9YfyFI",
+     "title": "What happens if AI just keeps getting smarter?",
+     "channel": "Rational Animations",
+     "published": "2025-05-02",
+     "quotes": [
+      {
+       "id": "aq0260",
+       "text": "If we do reach this point [where AIs are incomprehensible machine gods], probably humanity would go extinct for the same reason we drove so many other species extinct: not because we wanted to wipe them out, but because we were busy reshaping the world and it wasn't worth our effort to keep them around.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 126.9,
+       "end": 142.1,
+       "quoteStart": 127.2,
+       "transcript": "If we do reach this point, probably humanity would go extinct for the same reason we drove so many other species extinct: not because we wanted to wipe them out, but because we were busy reshaping the world and it wasn't worth our effort to keep them around."
+      },
+      {
+       "id": "aq0261",
+       "text": "We cannot simply ignore the problem—just hoping for powerful AIs to not hurt us literally means gambling the fate of our entire species.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 727.5,
+       "end": 737.6,
+       "quoteStart": 727.8,
+       "transcript": "important things to consider. We cannot simply ignore the problem - just hoping for powerful AIs to not hurt us literally means gambling the fate of our entire species."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ezra Klein",
+   "role": "Host, The Ezra Klein Show (NYT)",
+   "group": "Media, hosts & commentators",
+   "videos": [
+    {
+     "id": "fjZ90V_JREk",
+     "title": "Why Are We Sprinting Off the A.I. Cliff? | The Ezra Klein Show",
+     "channel": "The Ezra Klein Show",
+     "published": "2026-09-20",
+     "quotes": [
+      {
+       "id": "aq0247",
+       "text": "What I think we should focus on is something more straightforward, something nearer at hand: loss of human control over A.I. That may or may not result in total human extinction. I'm agnostic on that question. But it would be bad. We shouldn't allow it to happen.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 1159.3,
+       "end": 1177.4,
+       "quoteStart": 1159.6,
+       "transcript": "What I think weshould focus on is something morestraightforward, something nearer at hand: loss of human control over A.I. That may or may not resultin total human extinction. I’m agnostic on thatquestion. But it would be bad. We shouldn’t allowit to happen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Fraser Cain",
+   "role": "Publisher, Universe Today; astronomy YouTuber",
+   "group": "Media, hosts & commentators",
+   "videos": [
+    {
+     "id": "1u07Q7WUVWo",
+     "title": "Cosmology, AI Doom, and the Future of Humanity with Fraser Cain",
+     "channel": "Doom Debates",
+     "published": "2024-11-21",
+     "quotes": [
+      {
+       "id": "aq0209",
+       "text": "I would say it's about 50%.",
+       "prompt": "When asked for his p(doom)",
+       "stance": "concerned",
+       "start": 320.3,
+       "end": 334.8,
+       "quoteStart": 320.6,
+       "transcript": "mhm Fraser Kane what is your P Doom I would say it's about 50% okay wow can you unpack that a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gaëtan Selle",
+   "role": "Host, The Flares (YouTube)",
+   "group": "Media, hosts & commentators",
+   "videos": [
+    {
+     "id": "_sksNkjT-wA",
+     "title": "AI Will Kill Us All — Liron Shapira on The Flares",
+     "channel": "Doom Debates",
+     "published": "2024-12-27",
+     "quotes": [
+      {
+       "id": "c0684",
+       "text": "I see the problem. I am actually a doomer. I think we don't have a lot of probability to survive during my lifetime, but I can't live my life thinking this. It's too hard.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 2151.2,
+       "end": 2168.1,
+       "quoteStart": 2151.5,
+       "transcript": "myself I kind of I see the problem I am actually a Doomer I think we don't have a lot of yeah probability to survive and during my lifetime but I can't leave my life thinking this it's too too hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Glenn Beck",
+   "role": "Host, The Glenn Beck Program",
+   "group": "Media, hosts & commentators",
+   "videos": [
+    {
+     "id": "vSwCCZv4D_8",
+     "title": "Is Silicon Valley creating our cyborg replacements?!",
+     "channel": "Glenn Beck",
+     "published": "2025-10-23",
+     "quotes": [
+      {
+       "id": "aq0111",
+       "text": "This is the end of humanity. If we lose control of our technology, it will become a master and not a tool.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 669.7,
+       "end": 679.2,
+       "quoteStart": 670.0,
+       "transcript": "it. This is the end of humanity. If we lose control of uh our technology, it will become a master and not a tool. And"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Keith Duggar",
+   "role": "Co-host, Machine Learning Street Talk",
+   "group": "Media, hosts & commentators",
+   "videos": [
+    {
+     "id": "4v-Qh3JQ4Jc",
+     "title": "Dr. Keith Duggar (Machine Learning Street Talk) vs. Liron Shapira — AI Doom Debate",
+     "channel": "Doom Debates",
+     "published": "2024-10-08",
+     "quotes": [
+      {
+       "id": "aq0389",
+       "text": "Absolutely, I agree with that statement and signed it.",
+       "prompt": "When asked about the statement that mitigating the risk of extinction from AI should be a global priority",
+       "stance": "concerned",
+       "start": 275.9,
+       "end": 324.9,
+       "quoteStart": 317.4,
+       "transcript": "one of the questions you had asked me right is whether I would sign that that uh statement and as soon as you you sent it to me I'm like absolutely you know I completely agree with it right yeah the the famous uh statement on AI risk from the center from AI safety uh you know mitigating the risk of Extinction from AI should be a global priority alongside other societal scale risks such as pandemics and nuclear war so we had this conversation offline and I was like what do you think of that statement Keith and Keith literally went on the website and signed it and showed me the email confirmation yeah yeah I don't know if they're going to accept my signature I guess you know I don't know if I'm uh important enough or big enough to uh add it to their their their document but absolutely I agree with that statement and and signed it so thank you for"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Liv Boeree",
+   "role": "Science communicator & former poker champion",
+   "group": "Media, hosts & commentators",
+   "videos": [
+    {
+     "id": "lRITRf-jH1g",
+     "title": "“If Anyone Builds It, Everyone Dies” Party — Max Tegmark, Rob Miles, Liv Boeree, Gary Marcus & more!",
+     "channel": "Doom Debates",
+     "published": "2025-09-19",
+     "quotes": [
+      {
+       "id": "c0594",
+       "text": "It's somewhere between 5 and 99%.",
+       "prompt": "Asked whether she personally has a p(doom)",
+       "stance": "concerned",
+       "start": 3777.5,
+       "end": 3794.9,
+       "quoteStart": 3787.6,
+       "transcript": ">> Okay. By the way, I haven't had you on my show so I haven't had a chance to ask do you personally have a P Doom. Um I mean it's somewhere between it's it's somewhere between five and 99%."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nate Hagens",
+   "role": "Host, The Great Simplification",
+   "group": "Media, hosts & commentators",
+   "videos": [
+    {
+     "id": "7Y_1_RmCJmA",
+     "title": "Why AI Development Is Not What You Think with Connor Leahy | TGS 184",
+     "channel": "Nate Hagens",
+     "published": "2025-06-25",
+     "quotes": [
+      {
+       "id": "bm057",
+       "text": "She just doesn't understand these risks that we face. So the first step is to make more people aware of the loss in jobs, the loss in autonomy, the fact that ASI could extinct us all, the loss of identity and the cognitive entropy that AI is gonna do.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 4070.0,
+       "end": 4101.4,
+       "quoteStart": 4070.3,
+       "transcript": "Um, I. And she said, oh boy, I wish I had some extra money, because if I did, I would put it into the market because AI is gonna make everyone so rich. Um, she just doesn't understand these risks that we face. So the first step is to make more people aware of the, loss in jobs, the loss in autonomy, the fact that a SI could, extinct us all, the loss of identity and the cognitive, um, entropy that AI is gonna do."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Richard Hanania",
+   "role": "Political commentator & author",
+   "group": "Media, hosts & commentators",
+   "videos": [
+    {
+     "id": "KqRbYZL7gN8",
+     "title": "Richard Hanania vs. Liron Shapira — AI Doom Debate",
+     "channel": "Doom Debates",
+     "published": "2025-06-28",
+     "quotes": [
+      {
+       "id": "aq0374",
+       "text": "Yeah, sure. You should treat it as seriously as you treat pandemics or nuclear war.",
+       "prompt": "When asked if he would sign the 2023 statement on extinction risk from AI",
+       "stance": "concerned",
+       "start": 491.4,
+       "end": 517.1,
+       "quoteStart": 508.2,
+       "transcript": "it, you know, on my side as well. Let me ask you this. Do you currently take AI uh seriously enough that you would have signed the statement on AI risk? The one that says from 2023, mitigating the risk of extinction from AI should be a global priority alongside other societal scale risks such as pandemics and nuclear war. Yeah, sure. You know, you should treat it as seriously as you treat pandemics or nuclear war. Yeah, I don't have a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "James Cameron",
+   "role": "Filmmaker (The Terminator, Avatar)",
+   "group": "Entertainment & culture",
+   "videos": [
+    {
+     "id": "YiT3uzZtRb0",
+     "title": "EXCLUSIVE: One-on-one interview with filmmaker James Cameron",
+     "channel": "CTV News",
+     "published": "2023-07-19",
+     "quotes": [
+      {
+       "id": "aq0036",
+       "text": "I absolutely share their concern. I warned you guys in 1984, but you didn't listen.",
+       "prompt": "Asked whether he shares the AI godfathers' concern that AI could risk the extinction of humanity",
+       "stance": "concerned",
+       "start": 523.9,
+       "end": 556.6,
+       "quoteStart": 546.1,
+       "transcript": "workaround I have just a few minutes left your time is limited so I do want to ask you a movie making question if you don't mind and that is around actually artificial intelligence you created a movie a few decades ago that at the time seemed Terminator seemed like a fantasy now most people who are the so-called Godfathers of AI say it's not so much a fantasy that in fact there could be a risk to the extinction of humanity do you share their concern about it no I absolutely share their concern of you know I warned you guys in 1984. but you didn't listen uh sure look"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Liam Robins",
+   "role": "College student, George Washington University",
+   "group": "Students & the public",
+   "videos": [
+    {
+     "id": "VwYQxo8N8aM",
+     "title": "His P(Doom) Doubles At The End — AI Safety Debate with Liam Robins, GWU Sophomore",
+     "channel": "Doom Debates",
+     "published": "2025-07-15",
+     "quotes": [
+      {
+       "id": "c0672",
+       "text": "As we've been talking, I have mentally been like, yeah, maybe my Bayes factors are stronger than they should have been. [...] And after I do that, my p(doom) goes from like 3% to 8%.",
+       "prompt": "",
+       "stance": "concerned",
+       "start": 3332.0,
+       "end": 3357.3,
+       "quoteStart": 3332.3,
+       "transcript": ">> So, okay, here's here's something I'll tell you is that like as we've been talking, I have like mentally been like, yeah, may maybe my B factors are stronger than they should have been. Um, so like I updated the 75 to8, the 2 to 4, and like the 6 to 7. And after I do that, my pjoom goes from like 3% to 8%."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "videosSearched": 1902,
+ "built": "Dec 16, 2026"
+}
