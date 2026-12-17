@@ -14,12 +14,16 @@ const links = [
   { href: "/search", label: "Search" },
   { href: "/browse", label: "Browse" },
   // /transcribe is shelved: the page still exists but is intentionally unlinked.
-  // Served by a rewrite to the Snippy Daily Worker, so it must be a full navigation, not a client-side Link.
-  { href: "/daily", label: "Daily", external: true },
 ];
+
+// After the Resources menu. Served by a rewrite to the Snippy Daily Worker, so it must be a full
+// navigation, not a client-side Link. The Worker draws its own copy of this bar: keep the two in step
+// (tallchap/snippy-daily-clips, site/public).
+const daily = { href: "/daily", label: "Daily" };
 
 export function NavLinks() {
   const pathname = usePathname();
+  const dailyActive = pathname === daily.href || pathname.startsWith(`${daily.href}/`);
 
   return (
     <nav className="site-links" aria-label="Main navigation">
@@ -27,16 +31,7 @@ export function NavLinks() {
         const active =
           pathname === link.href || (link.href === "/chat" && pathname === "/");
         const className = active ? "site-link active" : "site-link";
-        return link.external ? (
-          <a
-            key={link.href}
-            href={link.href}
-            className={className}
-            aria-current={active ? "page" : undefined}
-          >
-            {link.label}
-          </a>
-        ) : (
+        return (
           <Link
             key={link.href}
             href={link.href}
@@ -48,6 +43,13 @@ export function NavLinks() {
         );
       })}
       <ResourcesMenu pathname={pathname} />
+      <a
+        href={daily.href}
+        className={dailyActive ? "site-link active" : "site-link"}
+        aria-current={dailyActive ? "page" : undefined}
+      >
+        {daily.label}
+      </a>
     </nav>
   );
 }
